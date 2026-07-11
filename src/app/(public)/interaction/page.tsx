@@ -7,11 +7,7 @@ import {
   Search,
 } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import {
-  checkInteraction,
-  isCheckError,
-  type InteractionSeverity,
-} from "@/lib/interactions";
+import { checkInteraction, isCheckError } from "@/lib/interactions";
 import { AuthButton } from "@/components/AuthButton";
 import { SEVERITY_STYLES } from "@/lib/severity-styles";
 import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
@@ -19,36 +15,6 @@ import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
 interface InteractionPageProps {
   searchParams: { a?: string; b?: string };
 }
-
-// const SEVERITY_STYLES: Record<
-//   InteractionSeverity,
-//   { label: string; bg: string; text: string; border: string }
-// > = {
-//   major: {
-//     label: "Major",
-//     bg: "bg-severity-major/10",
-//     text: "text-severity-major",
-//     border: "border-severity-major",
-//   },
-//   moderate: {
-//     label: "Moderate",
-//     bg: "bg-severity-moderate/10",
-//     text: "text-severity-moderate",
-//     border: "border-severity-moderate",
-//   },
-//   minor: {
-//     label: "Minor",
-//     bg: "bg-severity-minor/10",
-//     text: "text-severity-minor",
-//     border: "border-severity-minor",
-//   },
-//   unknown: {
-//     label: "Unknown severity",
-//     bg: "bg-ink/5",
-//     text: "text-ink/60",
-//     border: "border-ink/20",
-//   },
-// };
 
 export default async function InteractionPage({
   searchParams,
@@ -139,9 +105,10 @@ export default async function InteractionPage({
                   {result.drugAName} and {result.drugBName} appear together in
                   our interaction dataset, but no clinical severity rating is
                   available for this pair — this typically means the interaction
-                  is theoretical or doesn't exist at all, not well-established,
-                  rather than a confirmed clinical concern. Still worth
-                  confirming with a pharmacist if you're unsure.
+                  is theoretical or doesn&apos;t exist at all, not
+                  well-established, rather than a confirmed clinical concern.
+                  Still worth confirming with a pharmacist if you&apos;re
+                  unsure.
                 </>
               ) : (
                 <>

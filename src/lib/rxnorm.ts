@@ -9,6 +9,11 @@ export interface RxNormCandidate {
   synonym?: string;
 }
 
+interface DrugRow {
+  rxcui: string;
+  name: string;
+}
+
 /**
  * Fast prefix search against our seeded `drugs` table via Postgres.
  */
@@ -28,7 +33,10 @@ async function dbPrefixSearch(
     return [];
   }
 
-  return (data ?? []).map((row: any) => ({ rxcui: row.rxcui, name: row.name }));
+  return ((data ?? []) as DrugRow[]).map((row) => ({
+    rxcui: row.rxcui,
+    name: row.name,
+  }));
 }
 
 /**
@@ -50,7 +58,15 @@ async function dbFuzzySearch(
     return [];
   }
 
-  return (data ?? []).map((row: any) => ({ rxcui: row.rxcui, name: row.name }));
+  return ((data ?? []) as DrugRow[]).map((row) => ({
+    rxcui: row.rxcui,
+    name: row.name,
+  }));
+}
+
+interface ApproximateCandidate {
+  rxcui?: string;
+  name?: string;
 }
 
 /**
@@ -71,19 +87,20 @@ async function approximateSearch(
   }
 
   const data = await res.json();
-  const rawCandidates = data?.approximateGroup?.candidate ?? [];
+  const rawCandidates: ApproximateCandidate[] =
+    data?.approximateGroup?.candidate ?? [];
 
   const seenRxcuis = new Set<string>();
-  const uniqueCandidates = rawCandidates.filter((c: any) => {
+  const uniqueCandidates = rawCandidates.filter((c) => {
     if (!c.rxcui || seenRxcuis.has(c.rxcui)) return false;
     seenRxcuis.add(c.rxcui);
     return true;
   });
 
   const withNames = await Promise.all(
-    uniqueCandidates.map(async (c: any) => {
-      const name = c.name ?? (await getDrugNameByRxcui(c.rxcui));
-      return name ? { rxcui: c.rxcui, name } : null;
+    uniqueCandidates.map(async (c) => {
+      const name = c.name ?? (await getDrugNameByRxcui(c.rxcui!));
+      return name ? { rxcui: c.rxcui!, name } : null;
     })
   );
 
@@ -123,54 +140,14 @@ export async function getDrugNameByRxcui(
   return data?.propConceptGroup?.propConcept?.[0]?.propValue ?? null;
 }
 
+interface RxClassDrugInfo {
+  minConcept?: { name?: string };
+  rxclassMinConceptItem?: { classType?: string; className?: string };
+}
+
 /**
  * Get related drug class info (used for detail pages).
  */
-// export async function getDrugClasses(rxcui: string): Promise<string[]> {
-//   const url = `${RXNORM_BASE}/rxclass/class/byRxcui.json?rxcui=${rxcui}`;
-//   const res = await fetch(url);
-
-//   if (!res.ok) return [];
-
-//   const data = await res.json();
-//   const groups = data?.rxclassDrugInfoList?.rxclassDrugInfo ?? [];
-
-//   const classNames = groups
-//     .map((g: any) => g?.rxclassMinConceptItem?.className)
-//     .filter(Boolean);
-
-//   return Array.from(new Set(classNames)) as string[];
-// }
-
-// export async function getDrugClasses(rxcui: string): Promise<string[]> {
-//   try {
-//     const url = `${RXNORM_BASE}/rxclass/class/byRxcui.json?rxcui=${rxcui}`;
-//     const res = await fetch(url);
-//     if (!res.ok) return [];
-
-//     const data = await res.json();
-//     const groups = data?.rxclassDrugInfoList?.rxclassDrugInfo ?? [];
-
-//     // only keep genuine classification types — pharmacologic class,
-//     // mechanism of action, and VA therapeutic class. Excludes DISEASE
-//     // (indications/contraindications), CHEM, and PK, which aren't
-//     // actually "what class this drug belongs to."
-//     const relevantTypes = new Set(["EPC", "MOA", "VA"]);
-
-//     const classNames = groups
-//       .filter((g: any) =>
-//         relevantTypes.has(g?.rxclassMinConceptItem?.classType)
-//       )
-//       .map((g: any) => g?.rxclassMinConceptItem?.className)
-//       .filter(Boolean);
-
-//     return Array.from(new Set(classNames)) as string[];
-//   } catch (err) {
-//     console.error(`getDrugClasses failed for rxcui ${rxcui}:`, err);
-//     return [];
-//   }
-// }
-
 export async function getDrugClasses(rxcui: string): Promise<string[]> {
   return withCache(`rxnorm:classes:${rxcui}`, async () => {
     try {
@@ -179,19 +156,20 @@ export async function getDrugClasses(rxcui: string): Promise<string[]> {
       if (!res.ok) return [];
 
       const data = await res.json();
-      const groups = data?.rxclassDrugInfoList?.rxclassDrugInfo ?? [];
+      const groups: RxClassDrugInfo[] =
+        data?.rxclassDrugInfoList?.rxclassDrugInfo ?? [];
 
       const relevantTypes = new Set(["EPC", "MOA", "VA"]);
 
       const classNames = groups
-        .filter((g: any) => !String(g?.minConcept?.name ?? "").includes("/"))
-        .filter((g: any) =>
-          relevantTypes.has(g?.rxclassMinConceptItem?.classType)
+        .filter((g) => !String(g?.minConcept?.name ?? "").includes("/"))
+        .filter((g) =>
+          relevantTypes.has(g?.rxclassMinConceptItem?.classType ?? "")
         )
-        .map((g: any) => g?.rxclassMinConceptItem?.className)
-        .filter(Boolean);
+        .map((g) => g?.rxclassMinConceptItem?.className)
+        .filter((name): name is string => Boolean(name));
 
-      return Array.from(new Set(classNames)) as string[];
+      return Array.from(new Set(classNames));
     } catch (err) {
       console.error(`getDrugClasses failed for rxcui ${rxcui}:`, err);
       return [];
@@ -249,11 +227,15 @@ export interface RelatedConcepts {
   clinicalDrugs: RelatedConcept[];
 }
 
+interface ConceptGroup {
+  tty?: string;
+  conceptProperties?: { rxcui: string; name: string }[];
+}
+
 /**
  * Pulls related concepts across term types: brand names, active
  * ingredients, dosage forms, and specific clinical/branded formulations.
  */
-
 export async function getRelatedConcepts(
   rxcui: string
 ): Promise<RelatedConcepts> {
@@ -270,12 +252,12 @@ export async function getRelatedConcepts(
     if (!res.ok) return empty;
 
     const data = await res.json();
-    const groups = data?.relatedGroup?.conceptGroup ?? [];
+    const groups: ConceptGroup[] = data?.relatedGroup?.conceptGroup ?? [];
 
     function extract(tty: string): RelatedConcept[] {
-      const group = groups.find((g: any) => g.tty === tty);
+      const group = groups.find((g) => g.tty === tty);
       const props = group?.conceptProperties ?? [];
-      return props.map((p: any) => ({ rxcui: p.rxcui, name: p.name }));
+      return props.map((p) => ({ rxcui: p.rxcui, name: p.name }));
     }
 
     return {

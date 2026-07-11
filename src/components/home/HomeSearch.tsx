@@ -64,18 +64,18 @@ export function HomeSearch({ drugCount, interactionCount }: HomeSearchProps) {
     setLoadingTerm(null);
   }
 
-  const HEADING_COPY = {
-    lookup: {
-      title: "Look up any drug, fast.",
-      subtitle:
-        "Search dosage, classification, warnings, and FDA-approved labeling — built for pharmacy students.",
-    },
-    interaction: {
-      title: "Know before you combine.",
-      subtitle:
-        "Look up drugs, check interactions, and study with confidence — built for pharmacy students.",
-    },
-  };
+  // const HEADING_COPY = {
+  //   lookup: {
+  //     title: "Look up any drug, fast.",
+  //     subtitle:
+  //       "Search dosage, classification, warnings, and FDA-approved labeling — built for pharmacy students.",
+  //   },
+  //   interaction: {
+  //     title: "Know before you combine.",
+  //     subtitle:
+  //       "Look up drugs, check interactions, and study with confidence — built for pharmacy students.",
+  //   },
+  // };
 
   return (
     <main className="relative mx-auto flex min-h-screen max-w-3xl flex-col items-center px-6 pt-20 sm:pt-28">

@@ -2,10 +2,10 @@
 
 import { useState, useRef } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { SEVERITY_STYLES } from "@/lib/severity-styles";
 import type { DrugInteractionsList } from "@/lib/interactions";
 import { ExternalLink } from "lucide-react";
-import { useRouter } from "next/navigation";
 
 const INITIAL_SHOW_COUNT = 8;
 
@@ -20,10 +20,10 @@ export function InteractionsSection({
 }) {
   const [showAll, setShowAll] = useState(false);
   const listRef = useRef<HTMLUListElement>(null);
+  const router = useRouter();
 
   const handleShowAll = () => {
     setShowAll(true);
-    // wait for the DOM to update with the expanded list before scrolling
     requestAnimationFrame(() => {
       listRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -63,7 +63,6 @@ export function InteractionsSection({
 
   const visible = showAll ? list : list.slice(0, INITIAL_SHOW_COUNT);
   const remaining = list.length - visible.length;
-  const router = useRouter();
 
   return (
     <div className="flex flex-col gap-3">

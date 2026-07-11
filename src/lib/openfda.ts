@@ -11,7 +11,20 @@ export interface DrugLabelInfo {
   boxedWarning: string[] | null;
 }
 
-async function fetchLabelBySearch(query: string): Promise<any | null> {
+interface OpenFdaLabelResult {
+  indications_and_usage?: string[];
+  dosage_and_administration?: string[];
+  contraindications?: string[];
+  warnings?: string[];
+  warnings_and_cautions?: string[];
+  adverse_reactions?: string[];
+  pregnancy?: string[];
+  boxed_warning?: string[];
+}
+
+async function fetchLabelBySearch(
+  query: string
+): Promise<OpenFdaLabelResult | null> {
   const url = `${OPENFDA_BASE}?search=${encodeURIComponent(query)}&limit=1`;
   const res = await fetch(url);
   if (!res.ok) return null;

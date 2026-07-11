@@ -34,7 +34,7 @@ export async function withCache<T>(
   const expiresAt = new Date(Date.now() + ttlSeconds * 1000).toISOString();
   const { error: upsertError } = await supabase.from("api_cache").upsert({
     cache_key: cacheKey,
-    response: fresh as any,
+    response: fresh as unknown as Record<string, unknown>,
     expires_at: expiresAt,
   });
 

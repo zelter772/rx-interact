@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { ArrowLeft, Bookmark, AlertTriangle } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { ClinicalTextSection } from "@/components/drug/ClinicalTextSection";
 import type { RelatedConcept, RelatedConcepts } from "@/lib/rxnorm";
 import type { DrugLabelInfo } from "@/lib/openfda";
-import { splitIntoSentences } from "@/lib/text";
 import { SaveButton } from "@/components/drug/SaveButton";
 import { AuthButton } from "@/components/AuthButton";
 import type { DrugInteractionsList } from "@/lib/interactions";
