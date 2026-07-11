@@ -14,6 +14,7 @@ export function AuthButton() {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    const supabase = createClient();
     supabase.auth
       .getUser()
       .then(({ data }) => setEmail(data.user?.email ?? null));

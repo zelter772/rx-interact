@@ -19,7 +19,9 @@ export default async function DashboardPage() {
 
   const { data: savedItems, error } = await supabase
     .from("user_saved_items")
-    .select("id, drug_id, created_at, drugs!drug_id(id, rxcui, name)")
+    .select(
+      "id, drug_id, notes, note_font, note_style, updated_at, created_at, drugs!drug_id(id, rxcui, name)"
+    )
     .eq("user_id", user.id)
     .eq("item_type", "drug")
     .order("created_at", { ascending: false });
@@ -63,6 +65,10 @@ export default async function DashboardPage() {
               drugId: drug.id,
               rxcui: drug.rxcui,
               name: drug.name,
+              notes: item.notes,
+              noteFont: item.note_font ?? "caveat",
+              noteStyle: item.note_style ?? "sticky",
+              updatedAt: item.updated_at,
             };
           })
           .filter((x): x is NonNullable<typeof x> => x !== null)}

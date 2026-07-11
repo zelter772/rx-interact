@@ -16,6 +16,7 @@ export function SaveButton({ drugId, onSavedChange }: SaveButtonProps) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    const supabase = createClient();
     let mounted = true;
     supabase.auth.getUser().then(async ({ data }) => {
       if (!mounted) return;

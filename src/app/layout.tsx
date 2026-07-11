@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import {
+  Fraunces,
+  IBM_Plex_Sans,
+  IBM_Plex_Mono,
+  Caveat,
+  Kalam,
+  Patrick_Hand,
+} from "next/font/google";
 import NextTopLoader from "nextjs-toploader";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
@@ -22,6 +29,24 @@ const plexMono = IBM_Plex_Mono({
   weight: ["400", "500"],
 });
 
+const caveat = Caveat({
+  subsets: ["latin"],
+  variable: "--font-hand-caveat",
+  weight: ["500", "600"],
+});
+
+const kalam = Kalam({
+  subsets: ["latin"],
+  variable: "--font-hand-kalam",
+  weight: ["400", "700"],
+});
+
+const patrickHand = Patrick_Hand({
+  subsets: ["latin"],
+  variable: "--font-hand-patrick",
+  weight: ["400"],
+});
+
 export const metadata: Metadata = {
   title: "Rx Interact",
   description: "Drug interaction and dosage reference for pharmacy students.",
@@ -36,7 +61,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${fraunces.variable} ${plexSans.variable} ${plexMono.variable}`}
+      className={`${fraunces.variable} ${plexSans.variable} ${plexMono.variable} ${caveat.variable} ${kalam.variable} ${patrickHand.variable}`}
     >
       <body className="bg-paper font-sans text-ink antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>

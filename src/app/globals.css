@@ -10,6 +10,8 @@
   --color-brand-dark: 11 83 71;
   --color-brand-light: 228 240 236;
   --color-gold: 201 162 39;
+  --color-gold-light: 250 240 210;
+  --color-gold-dark: 133 104 20;
   --color-severity-minor: 76 122 94;
   --color-severity-moderate: 201 138 46;
   --color-severity-major: 179 57 44;
@@ -23,6 +25,8 @@
   --color-brand-dark: 126 232 192;
   --color-brand-light: 22 48 42;
   --color-gold: 227 193 90;
+  --color-gold-light: 58 47 20;
+  --color-gold-dark: 240 210 130;
   --color-severity-minor: 127 184 143;
   --color-severity-moderate: 224 169 74;
   --color-severity-major: 224 102 90;
@@ -91,4 +95,42 @@ body {
 
 .animate-fade-slide {
   animation: fade-slide-up 0.25s ease-out;
+}
+
+@keyframes sticky-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95) rotate(0deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(var(--sticky-rotate, -1deg));
+  }
+}
+
+.animate-sticky-pop {
+  animation: sticky-pop-in 0.2s ease-out;
+}
+
+@keyframes save-check-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+.animate-save-check {
+  animation: save-check-pop 1.4s ease-out forwards;
 }

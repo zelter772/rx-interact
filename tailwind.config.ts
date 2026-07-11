@@ -18,7 +18,11 @@ const config: Config = {
           dark: "rgb(var(--color-brand-dark) / <alpha-value>)",
           light: "rgb(var(--color-brand-light) / <alpha-value>)",
         },
-        gold: "rgb(var(--color-gold) / <alpha-value>)",
+        gold: {
+          DEFAULT: "rgb(var(--color-gold) / <alpha-value>)",
+          light: "rgb(var(--color-gold-light) / <alpha-value>)",
+          dark: "rgb(var(--color-gold-dark) / <alpha-value>)",
+        },
         severity: {
           minor: "rgb(var(--color-severity-minor) / <alpha-value>)",
           moderate: "rgb(var(--color-severity-moderate) / <alpha-value>)",
@@ -29,6 +33,9 @@ const config: Config = {
         display: ["var(--font-fraunces)", "serif"],
         sans: ["var(--font-plex-sans)", "sans-serif"],
         mono: ["var(--font-plex-mono)", "monospace"],
+        "hand-caveat": ["var(--font-hand-caveat)", "cursive"],
+        "hand-kalam": ["var(--font-hand-kalam)", "cursive"],
+        "hand-patrick": ["var(--font-hand-patrick)", "cursive"],
       },
     },
   },

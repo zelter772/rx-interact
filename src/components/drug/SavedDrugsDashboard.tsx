@@ -3,11 +3,18 @@
 import { useState } from "react";
 import { SavedDrugsList } from "@/components/drug/SavedDrugsList";
 
+type NoteFont = "caveat" | "kalam" | "patrick";
+type NoteStyle = "sticky" | "plain";
+
 interface SavedDrug {
   id: string;
   drugId: string;
   rxcui: string;
   name: string;
+  notes: string | null;
+  noteFont: NoteFont;
+  noteStyle: NoteStyle;
+  updatedAt: string | null;
 }
 
 export function SavedDrugsDashboard({
