@@ -1,0 +1,952 @@
+{
+  "acetylsalicylic acid": {
+    "rxcui": "1191",
+    "score": 100,
+    "matchedName": "Acetylsalicylic acid"
+  },
+  "salbutamol": {
+    "rxcui": "435",
+    "score": 100,
+    "matchedName": "Salbutamol"
+  },
+  "aloe vera leaf": {
+    "rxcui": "1306128",
+    "score": 100,
+    "matchedName": "Aloe Vera Leaf"
+  },
+  "conjugated estrogens": {
+    "rxcui": "4099",
+    "score": 100,
+    "matchedName": "Conjugated estrogens"
+  },
+  "asparaginase erwinia chrysanthemi": {
+    "rxcui": "1431738",
+    "score": 100,
+    "matchedName": "Asparaginase Erwinia chrysanthemi"
+  },
+  "lipoic acid": {
+    "rxcui": "6417",
+    "score": 100,
+    "matchedName": "Lipoic acid"
+  },
+  "tetracosactide": {
+    "rxcui": "2890",
+    "score": 100,
+    "matchedName": "Tetracosactide"
+  },
+  "diclofenamide": {
+    "rxcui": "3353",
+    "score": 100,
+    "matchedName": "Diclofenamide"
+  },
+  "dicoumarol": {
+    "rxcui": "1598",
+    "score": 100,
+    "matchedName": "Dicoumarol"
+  },
+  "enfortumab vedotin": {
+    "rxcui": "2277607",
+    "score": 100,
+    "matchedName": "Enfortumab vedotin"
+  },
+  "esterified estrogens": {
+    "rxcui": "214549",
+    "score": 100,
+    "matchedName": "Esterified estrogens"
+  },
+  "ethinylestradiol": {
+    "rxcui": "4124",
+    "score": 100,
+    "matchedName": "Ethinylestradiol"
+  },
+  "etacrynic acid": {
+    "rxcui": "4109",
+    "score": 100,
+    "matchedName": "Etacrynic acid"
+  },
+  "ginseng": {
+    "rxcui": "325526",
+    "score": 100,
+    "matchedName": "Ginseng"
+  },
+  "garlic": {
+    "rxcui": "265647",
+    "score": 100,
+    "matchedName": "Garlic"
+  },
+  "isoprenaline": {
+    "rxcui": "6054",
+    "score": 100,
+    "matchedName": "Isoprenaline"
+  },
+  "orciprenaline": {
+    "rxcui": "7688",
+    "score": 100,
+    "matchedName": "Orciprenaline"
+  },
+  "medroxyprogesterone acetate": {
+    "rxcui": "1000112",
+    "score": 100,
+    "matchedName": "Medroxyprogesterone acetate"
+  },
+  "megestrol acetate": {
+    "rxcui": "29451",
+    "score": 100,
+    "matchedName": "Megestrol acetate"
+  },
+  "metamfetamine": {
+    "rxcui": "6816",
+    "score": 100,
+    "matchedName": "Metamfetamine"
+  },
+  "nalidixic acid": {
+    "rxcui": "7240",
+    "score": 100,
+    "matchedName": "Nalidixic acid"
+  },
+  "pancrelipase": {
+    "rxcui": "392491",
+    "score": 100,
+    "matchedName": "Pancrelipase"
+  },
+  "norethisterone": {
+    "rxcui": "7514",
+    "score": 100,
+    "matchedName": "Norethisterone"
+  },
+  "nicotinamide": {
+    "rxcui": "7405",
+    "score": 100,
+    "matchedName": "Nicotinamide"
+  },
+  "somatotropin": {
+    "rxcui": "61148",
+    "score": 100,
+    "matchedName": "Somatotropin"
+  },
+  "tioguanine": {
+    "rxcui": "10485",
+    "score": 100,
+    "matchedName": "Tioguanine"
+  },
+  "torasemide": {
+    "rxcui": "38413",
+    "score": 100,
+    "matchedName": "Torasemide"
+  },
+  "alimemazine": {
+    "rxcui": "10825",
+    "score": 100,
+    "matchedName": "Alimemazine"
+  },
+  "turmeric": {
+    "rxcui": "1114883",
+    "score": 100,
+    "matchedName": "Turmeric"
+  },
+  "insulin human": {
+    "rxcui": "253182",
+    "score": 100,
+    "matchedName": "Insulin human"
+  },
+  "insulin glulisine": {
+    "rxcui": "400008",
+    "score": 100,
+    "matchedName": "Insulin glulisine"
+  },
+  "ergometrine": {
+    "rxcui": "4021",
+    "score": 100,
+    "matchedName": "Ergometrine"
+  },
+  "levosalbutamol": {
+    "rxcui": "237159",
+    "score": 100,
+    "matchedName": "Levosalbutamol"
+  },
+  "methylergometrine": {
+    "rxcui": "6883",
+    "score": 100,
+    "matchedName": "Methylergometrine"
+  },
+  "beclomethasone dipropionate": {
+    "rxcui": "1348",
+    "score": 100,
+    "matchedName": "Beclomethasone dipropionate"
+  },
+  "cyanocobalamin": {
+    "rxcui": "11248",
+    "score": 100,
+    "matchedName": "Cyanocobalamin"
+  },
+  "alendronic acid": {
+    "rxcui": "236083",
+    "score": 100,
+    "matchedName": "Alendronic acid"
+  },
+  "dextropropoxyphene": {
+    "rxcui": "8785",
+    "score": 100,
+    "matchedName": "Dextropropoxyphene"
+  },
+  "porfimer sodium": {
+    "rxcui": "333848",
+    "score": 100,
+    "matchedName": "Porfimer sodium"
+  },
+  "mefenamic acid": {
+    "rxcui": "6693",
+    "score": 100,
+    "matchedName": "Mefenamic acid"
+  },
+  "vasopressin": {
+    "rxcui": "11149",
+    "score": 100,
+    "matchedName": "Vasopressin"
+  },
+  "echinacea": {
+    "rxcui": "228041",
+    "score": 100,
+    "matchedName": "Echinacea"
+  },
+  "choline salicylate": {
+    "rxcui": "20974",
+    "score": 100,
+    "matchedName": "Choline salicylate"
+  },
+  "ferrous sulfate anhydrous": {
+    "rxcui": "259346",
+    "score": 100,
+    "matchedName": "Ferrous sulfate anhydrous"
+  },
+  "rifampicin": {
+    "rxcui": "9384",
+    "score": 100,
+    "matchedName": "Rifampicin"
+  },
+  "st. john's wort": {
+    "rxcui": "258326",
+    "score": 100,
+    "matchedName": "St. John's Wort"
+  },
+  "bismuth subcitrate potassium": {
+    "rxcui": "1294617",
+    "score": 100,
+    "matchedName": "Bismuth subcitrate potassium"
+  },
+  "bifidobacterium longum infantis": {
+    "rxcui": "100213",
+    "score": 100,
+    "matchedName": "Bifidobacterium longum infantis"
+  },
+  "calcium glucoheptonate": {
+    "rxcui": "47618",
+    "score": 100,
+    "matchedName": "Calcium glucoheptonate"
+  },
+  "meticillin": {
+    "rxcui": "2181306",
+    "score": 100,
+    "matchedName": "Meticillin"
+  },
+  "indium in-111 oxyquinoline": {
+    "rxcui": "1314372",
+    "score": 100,
+    "matchedName": "Indium In-111 oxyquinoline"
+  },
+  "methylphenobarbital": {
+    "rxcui": "6758",
+    "score": 100,
+    "matchedName": "Methylphenobarbital"
+  },
+  "benzylpenicillin": {
+    "rxcui": "7980",
+    "score": 100,
+    "matchedName": "Benzylpenicillin"
+  },
+  "phenoxymethylpenicillin": {
+    "rxcui": "7984",
+    "score": 100,
+    "matchedName": "Phenoxymethylpenicillin"
+  },
+  "lactic acid": {
+    "rxcui": "28393",
+    "score": 100,
+    "matchedName": "Lactic acid"
+  },
+  "mesalazine": {
+    "rxcui": "52582",
+    "score": 100,
+    "matchedName": "Mesalazine"
+  },
+  "clostridium tetani toxoid antigen (formaldehyde inactivated)": {
+    "rxcui": "798306",
+    "score": 100,
+    "matchedName": "Clostridium tetani toxoid antigen (formaldehyde inactivated)"
+  },
+  "trastuzumab emtansine": {
+    "rxcui": "1371041",
+    "score": 100,
+    "matchedName": "Trastuzumab emtansine"
+  },
+  "antihemophilic factor, human recombinant": {
+    "rxcui": "1300486",
+    "score": 100,
+    "matchedName": "Antihemophilic factor, human recombinant"
+  },
+  "chenodeoxycholic acid": {
+    "rxcui": "2323",
+    "score": 100,
+    "matchedName": "Chenodeoxycholic acid"
+  },
+  "human adenovirus e serotype 4 strain cl-68578 antigen": {
+    "rxcui": "1299785",
+    "score": 100,
+    "matchedName": "Human adenovirus e serotype 4 strain cl-68578 antigen"
+  },
+  "frangula purshiana bark": {
+    "rxcui": "1350209",
+    "score": 100,
+    "matchedName": "Frangula purshiana bark"
+  },
+  "bacillus calmette-guerin substrain tice live antigen": {
+    "rxcui": "221050",
+    "score": 100,
+    "matchedName": "Bacillus calmette-guerin substrain tice live antigen"
+  },
+  "gallium chloride ga-67": {
+    "rxcui": "314639",
+    "score": 100,
+    "matchedName": "Gallium chloride Ga-67"
+  },
+  "cholestyramine": {
+    "rxcui": "2447",
+    "score": 100,
+    "matchedName": "Cholestyramine"
+  },
+  "azilsartan medoxomil": {
+    "rxcui": "1091642",
+    "score": 100,
+    "matchedName": "Azilsartan medoxomil"
+  },
+  "lyme disease vaccine (recombinant ospa)": {
+    "rxcui": "54214",
+    "score": 100,
+    "matchedName": "Lyme disease vaccine (recombinant OspA)"
+  },
+  "meningococcal polysaccharide vaccine group c": {
+    "rxcui": "29503",
+    "score": 100,
+    "matchedName": "Meningococcal polysaccharide vaccine group C"
+  },
+  "mumps virus strain b level jeryl lynn live antigen": {
+    "rxcui": "798372",
+    "score": 100,
+    "matchedName": "Mumps virus strain B level jeryl lynn live antigen"
+  },
+  "human papillomavirus type 11 l1 capsid protein antigen": {
+    "rxcui": "798262",
+    "score": 100,
+    "matchedName": "Human papillomavirus type 11 L1 capsid protein antigen"
+  },
+  "measles virus vaccine live attenuated": {
+    "rxcui": "804179",
+    "score": 100,
+    "matchedName": "Measles virus vaccine live attenuated"
+  },
+  "poliovirus type 1 antigen (formaldehyde inactivated)": {
+    "rxcui": "763096",
+    "score": 100,
+    "matchedName": "Poliovirus type 1 antigen (formaldehyde inactivated)"
+  },
+  "rubella virus vaccine": {
+    "rxcui": "762817",
+    "score": 100,
+    "matchedName": "Rubella virus vaccine"
+  },
+  "smallpox (vaccinia) vaccine, live": {
+    "rxcui": "1492300",
+    "score": 100,
+    "matchedName": "Smallpox (Vaccinia) Vaccine, Live"
+  },
+  "pfizer-biontech covid-19 vaccine": {
+    "rxcui": "2468230",
+    "score": 100,
+    "matchedName": "Pfizer-BioNTech Covid-19 Vaccine"
+  },
+  "iodide i-123": {
+    "rxcui": "1361657",
+    "score": 100,
+    "matchedName": "Iodide I-123"
+  },
+  "iodide i-131": {
+    "rxcui": "1546394",
+    "score": 100,
+    "matchedName": "Iodide I-131"
+  },
+  "talimogene laherparepvec": {
+    "rxcui": "1721264",
+    "score": 100,
+    "matchedName": "Talimogene laherparepvec"
+  },
+  "phenylbutyric acid": {
+    "rxcui": "1546447",
+    "score": 100,
+    "matchedName": "Phenylbutyric acid"
+  },
+  "trichophyton mentagrophytes": {
+    "rxcui": "867357",
+    "score": 100,
+    "matchedName": "Trichophyton mentagrophytes"
+  },
+  "tuberculin purified protein derivative": {
+    "rxcui": "8948",
+    "score": 100,
+    "matchedName": "Tuberculin purified protein derivative"
+  },
+  "varicella zoster vaccine (recombinant)": {
+    "rxcui": "1986820",
+    "score": 100,
+    "matchedName": "Varicella Zoster Vaccine (Recombinant)"
+  },
+  "gallium nitrate": {
+    "rxcui": "25544",
+    "score": 100,
+    "matchedName": "Gallium nitrate"
+  },
+  "yellow fever vaccine": {
+    "rxcui": "804187",
+    "score": 100,
+    "matchedName": "Yellow Fever Vaccine"
+  },
+  "coagulation factor ix human": {
+    "rxcui": "221099",
+    "score": 100,
+    "matchedName": "Coagulation Factor IX Human"
+  },
+  "diamorphine": {
+    "rxcui": "3304",
+    "score": 100,
+    "matchedName": "Diamorphine"
+  },
+  "human cytomegalovirus immune globulin": {
+    "rxcui": "1997443",
+    "score": 100,
+    "matchedName": "Human cytomegalovirus immune globulin"
+  },
+  "etidronic acid": {
+    "rxcui": "1356715",
+    "score": 100,
+    "matchedName": "Etidronic acid"
+  },
+  "human botulinum neurotoxin a/b immune globulin": {
+    "rxcui": "544488",
+    "score": 100,
+    "matchedName": "Human botulinum neurotoxin A/B immune globulin"
+  },
+  "radium ra 223 dichloride": {
+    "rxcui": "1424174",
+    "score": 100,
+    "matchedName": "Radium Ra 223 dichloride"
+  },
+  "pamidronic acid": {
+    "rxcui": "1546406",
+    "score": 100,
+    "matchedName": "Pamidronic acid"
+  },
+  "human rho(d) immune globulin": {
+    "rxcui": "1789837",
+    "score": 100,
+    "matchedName": "Human Rho(D) immune globulin"
+  },
+  "strontium chloride sr-89": {
+    "rxcui": "281890",
+    "score": 100,
+    "matchedName": "Strontium chloride Sr-89"
+  },
+  "clavulanic acid": {
+    "rxcui": "21216",
+    "score": 100,
+    "matchedName": "Clavulanic acid"
+  },
+  "glutamic acid": {
+    "rxcui": "25916",
+    "score": 100,
+    "matchedName": "Glutamic acid"
+  },
+  "belladonna": {
+    "rxcui": "89781",
+    "score": 100,
+    "matchedName": "Belladonna"
+  },
+  "benzatropine": {
+    "rxcui": "1424",
+    "score": 100,
+    "matchedName": "Benzatropine"
+  },
+  "secretin human": {
+    "rxcui": "606396",
+    "score": 100,
+    "matchedName": "Secretin human"
+  },
+  "mepyramine": {
+    "rxcui": "9009",
+    "score": 100,
+    "matchedName": "Mepyramine"
+  },
+  "antithymocyte immunoglobulin (rabbit)": {
+    "rxcui": "107044",
+    "score": 100,
+    "matchedName": "Antithymocyte immunoglobulin (rabbit)"
+  },
+  "antithrombin alfa": {
+    "rxcui": "1427179",
+    "score": 100,
+    "matchedName": "Antithrombin Alfa"
+  },
+  "antithrombin iii human": {
+    "rxcui": "221062",
+    "score": 100,
+    "matchedName": "Antithrombin III human"
+  },
+  "antilymphocyte immunoglobulin (horse)": {
+    "rxcui": "91601",
+    "score": 100,
+    "matchedName": "Antilymphocyte immunoglobulin (horse)"
+  },
+  "interferon alfa-2a, recombinant": {
+    "rxcui": "5879",
+    "score": 100,
+    "matchedName": "Interferon alfa-2a, Recombinant"
+  },
+  "chloral hydrate": {
+    "rxcui": "2344",
+    "score": 100,
+    "matchedName": "Chloral hydrate"
+  },
+  "clorazepic acid": {
+    "rxcui": "235408",
+    "score": 100,
+    "matchedName": "Clorazepic acid"
+  },
+  "valproic acid": {
+    "rxcui": "11118",
+    "score": 100,
+    "matchedName": "Valproic acid"
+  },
+  "ginkgo biloba": {
+    "rxcui": "236809",
+    "score": 100,
+    "matchedName": "Ginkgo biloba"
+  },
+  "ioflupane i-123": {
+    "rxcui": "1426874",
+    "score": 100,
+    "matchedName": "Ioflupane I-123"
+  },
+  "muromonab": {
+    "rxcui": "42405",
+    "score": 100,
+    "matchedName": "Muromonab"
+  },
+  "sodium oxybate": {
+    "rxcui": "9899",
+    "score": 100,
+    "matchedName": "Sodium oxybate"
+  },
+  "isosorbide mononitrate": {
+    "rxcui": "28004",
+    "score": 100,
+    "matchedName": "Isosorbide mononitrate"
+  },
+  "colistimethate": {
+    "rxcui": "2708",
+    "score": 100,
+    "matchedName": "Colistimethate"
+  },
+  "lutetium lu 177 dotatate": {
+    "rxcui": "1999335",
+    "score": 100,
+    "matchedName": "Lutetium Lu 177 dotatate"
+  },
+  "oxitriptan": {
+    "rxcui": "94",
+    "score": 100,
+    "matchedName": "Oxitriptan"
+  },
+  "valaciclovir": {
+    "rxcui": "73645",
+    "score": 100,
+    "matchedName": "Valaciclovir"
+  },
+  "pentoxyverine": {
+    "rxcui": "20217",
+    "score": 100,
+    "matchedName": "Pentoxyverine"
+  },
+  "kava": {
+    "rxcui": "285228",
+    "score": 100,
+    "matchedName": "Kava"
+  },
+  "clofedanol": {
+    "rxcui": "21254",
+    "score": 100,
+    "matchedName": "Clofedanol"
+  },
+  "chamomile": {
+    "rxcui": "1309226",
+    "score": 100,
+    "matchedName": "Chamomile"
+  },
+  "deoxycholic acid": {
+    "rxcui": "3194",
+    "score": 100,
+    "matchedName": "Deoxycholic acid"
+  },
+  "valerian": {
+    "rxcui": "253206",
+    "score": 100,
+    "matchedName": "Valerian"
+  },
+  "icosapent": {
+    "rxcui": "90",
+    "score": 100,
+    "matchedName": "Icosapent"
+  },
+  "ginger": {
+    "rxcui": "285241",
+    "score": 100,
+    "matchedName": "Ginger"
+  },
+  "cefradine": {
+    "rxcui": "2239",
+    "score": 100,
+    "matchedName": "Cefradine"
+  },
+  "fludeoxyglucose (18f)": {
+    "rxcui": "1362737",
+    "score": 100,
+    "matchedName": "Fludeoxyglucose (18F)"
+  },
+  "diiodohydroxyquinoline": {
+    "rxcui": "3435",
+    "score": 100,
+    "matchedName": "Diiodohydroxyquinoline"
+  },
+  "sodium aurothiomalate": {
+    "rxcui": "4981",
+    "score": 100,
+    "matchedName": "Sodium aurothiomalate"
+  },
+  "triethylenetetramine": {
+    "rxcui": "10798",
+    "score": 100,
+    "matchedName": "Triethylenetetramine"
+  },
+  "fenofibric acid": {
+    "rxcui": "24852",
+    "score": 100,
+    "matchedName": "Fenofibric acid"
+  },
+  "rifamycin": {
+    "rxcui": "35616",
+    "score": 100,
+    "matchedName": "Rifamycin"
+  },
+  "goldenseal": {
+    "rxcui": "1372255",
+    "score": 100,
+    "matchedName": "Goldenseal"
+  },
+  "cefalotin": {
+    "rxcui": "2236",
+    "score": 100,
+    "matchedName": "Cefalotin"
+  },
+  "picosulfuric acid": {
+    "rxcui": "1546457",
+    "score": 100,
+    "matchedName": "Picosulfuric acid"
+  },
+  "cefapirin": {
+    "rxcui": "2238",
+    "score": 100,
+    "matchedName": "Cefapirin"
+  },
+  "cromoglicic acid": {
+    "rxcui": "42612",
+    "score": 100,
+    "matchedName": "Cromoglicic acid"
+  },
+  "levomefolic acid": {
+    "rxcui": "1025342",
+    "score": 100,
+    "matchedName": "Levomefolic acid"
+  },
+  "ursodeoxycholic acid": {
+    "rxcui": "11065",
+    "score": 100,
+    "matchedName": "Ursodeoxycholic acid"
+  },
+  "human c1-esterase inhibitor": {
+    "rxcui": "809864",
+    "score": 100,
+    "matchedName": "Human C1-esterase inhibitor"
+  },
+  "conestat alfa": {
+    "rxcui": "1599831",
+    "score": 100,
+    "matchedName": "Conestat alfa"
+  },
+  "pegademase": {
+    "rxcui": "59768",
+    "score": 100,
+    "matchedName": "Pegademase"
+  },
+  "phylloquinone": {
+    "rxcui": "8308",
+    "score": 100,
+    "matchedName": "Phylloquinone"
+  },
+  "monopotassium phosphate": {
+    "rxcui": "55019",
+    "score": 100,
+    "matchedName": "Monopotassium phosphate"
+  },
+  "iron dextran": {
+    "rxcui": "5992",
+    "score": 100,
+    "matchedName": "Iron Dextran"
+  },
+  "capsicum": {
+    "rxcui": "319780",
+    "score": 100,
+    "matchedName": "Capsicum"
+  },
+  "clove": {
+    "rxcui": "1364295",
+    "score": 100,
+    "matchedName": "Clove"
+  },
+  "aminobenzoic acid": {
+    "rxcui": "74",
+    "score": 100,
+    "matchedName": "Aminobenzoic acid"
+  },
+  "fosnetupitant": {
+    "rxcui": "2044417",
+    "score": 100,
+    "matchedName": "Fosnetupitant"
+  },
+  "saw palmetto": {
+    "rxcui": "236344",
+    "score": 100,
+    "matchedName": "Saw palmetto"
+  },
+  "aminocaproic acid": {
+    "rxcui": "99",
+    "score": 100,
+    "matchedName": "Aminocaproic acid"
+  },
+  "adefovir dipivoxil": {
+    "rxcui": "141400",
+    "score": 100,
+    "matchedName": "Adefovir dipivoxil"
+  },
+  "hydrocortisone butyrate": {
+    "rxcui": "103468",
+    "score": 100,
+    "matchedName": "Hydrocortisone butyrate"
+  },
+  "calcipotriol": {
+    "rxcui": "29365",
+    "score": 100,
+    "matchedName": "Calcipotriol"
+  },
+  "fluocinolone acetonide": {
+    "rxcui": "4461",
+    "score": 100,
+    "matchedName": "Fluocinolone acetonide"
+  },
+  "gamma-aminobutyric acid": {
+    "rxcui": "4617",
+    "score": 100,
+    "matchedName": "gamma-Aminobutyric acid"
+  },
+  "coagulation factor viia recombinant human": {
+    "rxcui": "253149",
+    "score": 100,
+    "matchedName": "Coagulation factor VIIa Recombinant Human"
+  },
+  "factor ix complex (human)": {
+    "rxcui": "1670383",
+    "score": 100,
+    "matchedName": "Factor IX Complex (Human)"
+  },
+  "erythropoietin": {
+    "rxcui": "105694",
+    "score": 100,
+    "matchedName": "Erythropoietin"
+  },
+  "von willebrand factor human": {
+    "rxcui": "826072",
+    "score": 100,
+    "matchedName": "Von Willebrand Factor Human"
+  },
+  "fibrinogen human": {
+    "rxcui": "2264108",
+    "score": 100,
+    "matchedName": "Fibrinogen human"
+  },
+  "coagulation factor x human": {
+    "rxcui": "1426166",
+    "score": 100,
+    "matchedName": "Coagulation factor X human"
+  },
+  "coenzyme m": {
+    "rxcui": "1546354",
+    "score": 100,
+    "matchedName": "Coenzyme M"
+  },
+  "chondroitin sulfate": {
+    "rxcui": "2473",
+    "score": 100,
+    "matchedName": "Chondroitin sulfate"
+  },
+  "sodium glycerophosphate": {
+    "rxcui": "1595589",
+    "score": 100,
+    "matchedName": "Sodium glycerophosphate"
+  },
+  "sacituzumab govitecan": {
+    "rxcui": "2360232",
+    "score": 100,
+    "matchedName": "Sacituzumab govitecan"
+  },
+  "papaya": {
+    "rxcui": "1011426",
+    "score": 100,
+    "matchedName": "Papaya"
+  },
+  "cranberry": {
+    "rxcui": "125933",
+    "score": 100,
+    "matchedName": "Cranberry"
+  },
+  "pyrophosphoric acid": {
+    "rxcui": "1546425",
+    "score": 100,
+    "matchedName": "Pyrophosphoric acid"
+  },
+  "hyaluronic acid": {
+    "rxcui": "5463",
+    "score": 100,
+    "matchedName": "Hyaluronic acid"
+  },
+  "trastuzumab deruxtecan": {
+    "rxcui": "2267582",
+    "score": 100,
+    "matchedName": "Trastuzumab deruxtecan"
+  },
+  "azelaic acid": {
+    "rxcui": "18602",
+    "score": 100,
+    "matchedName": "Azelaic acid"
+  },
+  "chorionic gonadotropin (human)": {
+    "rxcui": "340705",
+    "score": 100,
+    "matchedName": "Chorionic Gonadotropin (Human)"
+  },
+  "indium in-111 pentetreotide": {
+    "rxcui": "1724429",
+    "score": 100,
+    "matchedName": "Indium In-111 pentetreotide"
+  },
+  "copper oxodotreotide cu-64": {
+    "rxcui": "2396442",
+    "score": 100,
+    "matchedName": "Copper oxodotreotide Cu-64"
+  },
+  "follitropin": {
+    "rxcui": "227518",
+    "score": 100,
+    "matchedName": "Follitropin"
+  },
+  "samarium (153sm) lexidronam": {
+    "rxcui": "177906",
+    "score": 100,
+    "matchedName": "Samarium (153Sm) lexidronam"
+  },
+  "digoxin immune fab (ovine)": {
+    "rxcui": "1745257",
+    "score": 100,
+    "matchedName": "Digoxin Immune Fab (Ovine)"
+  },
+  "amrinone": {
+    "rxcui": "738",
+    "score": 100,
+    "matchedName": "Amrinone"
+  },
+  "clomifene": {
+    "rxcui": "2596",
+    "score": 100,
+    "matchedName": "Clomifene"
+  },
+  "factor xiii (human)": {
+    "rxcui": "1091605",
+    "score": 100,
+    "matchedName": "Factor XIII (human)"
+  },
+  "edetate calcium disodium anhydrous": {
+    "rxcui": "1371967",
+    "score": 100,
+    "matchedName": "Edetate calcium disodium anhydrous"
+  },
+  "edetate disodium anhydrous": {
+    "rxcui": "1299924",
+    "score": 100,
+    "matchedName": "Edetate disodium anhydrous"
+  },
+  "dehydrocholic acid": {
+    "rxcui": "3141",
+    "score": 100,
+    "matchedName": "Dehydrocholic acid"
+  },
+  "hexaminolevulinate": {
+    "rxcui": "1426872",
+    "score": 100,
+    "matchedName": "Hexaminolevulinate"
+  },
+  "flax seed": {
+    "rxcui": "318224",
+    "score": 100,
+    "matchedName": "Flax seed"
+  },
+  "gadofosveset trisodium": {
+    "rxcui": "1364289",
+    "score": 100,
+    "matchedName": "Gadofosveset trisodium"
+  },
+  "ergoloid mesylate": {
+    "rxcui": "4024",
+    "score": 100,
+    "matchedName": "Ergoloid mesylate"
+  },
+  "milk thistle": {
+    "rxcui": "259274",
+    "score": 100,
+    "matchedName": "Milk thistle"
+  },
+  "sodium cellulose phosphate": {
+    "rxcui": "342965",
+    "score": 100,
+    "matchedName": "Sodium cellulose phosphate"
+  },
+  "dextrose, unspecified form": {
+    "rxcui": "4850",
+    "score": 100,
+    "matchedName": "Dextrose, unspecified form"
+  }
+}

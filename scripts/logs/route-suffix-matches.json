@@ -1,0 +1,852 @@
+[
+  {
+    "sourceName": "Amphotericin B (cholesteryl sulfate)",
+    "baseName": "Amphotericin B",
+    "resolvedDrugId": "cab1f1af-8076-44b8-ae57-e9218f86c529"
+  },
+  {
+    "sourceName": "Amphotericin B (lipid complex)",
+    "baseName": "Amphotericin B",
+    "resolvedDrugId": "cab1f1af-8076-44b8-ae57-e9218f86c529"
+  },
+  {
+    "sourceName": "Calcitriol (topical)",
+    "baseName": "Calcitriol",
+    "resolvedDrugId": "2770c6e8-4601-456d-8042-a51760037b80"
+  },
+  {
+    "sourceName": "Abametapir (topical)",
+    "baseName": "Abametapir",
+    "resolvedDrugId": "cda893d0-85fd-4530-8474-884a8fa49bfd"
+  },
+  {
+    "sourceName": "Morphine (liposomal)",
+    "baseName": "Morphine",
+    "resolvedDrugId": "a309d4d2-5a4f-473a-a581-2f5e46ceaee5"
+  },
+  {
+    "sourceName": "Ranitidine (bismuth citrate)",
+    "baseName": "Ranitidine",
+    "resolvedDrugId": "4d5f8da6-037a-4fa5-bf10-8f7005f6658c"
+  },
+  {
+    "sourceName": "Alclometasone (topical)",
+    "baseName": "Alclometasone",
+    "resolvedDrugId": "65fef8d3-fe74-42a2-83a8-3a566606f056"
+  },
+  {
+    "sourceName": "Betamethasone (topical)",
+    "baseName": "Betamethasone",
+    "resolvedDrugId": "2a4617e2-6fb3-4e2e-bd64-3024eb2332bc"
+  },
+  {
+    "sourceName": "Clobetasol (topical)",
+    "baseName": "Clobetasol",
+    "resolvedDrugId": "3c7a44b0-f5f6-4a2d-8ad6-3b018c75f783"
+  },
+  {
+    "sourceName": "Clocortolone (topical)",
+    "baseName": "Clocortolone",
+    "resolvedDrugId": "6a3c211e-91f2-49b7-b544-8bd4a76c4ac7"
+  },
+  {
+    "sourceName": "Desonide (topical)",
+    "baseName": "Desonide",
+    "resolvedDrugId": "720ac68c-3d38-4fa6-8339-a9b6f2a7d477"
+  },
+  {
+    "sourceName": "Desoximetasone (topical)",
+    "baseName": "Desoximetasone",
+    "resolvedDrugId": "9f63a9b1-4165-49e7-981e-a3a1730c5b91"
+  },
+  {
+    "sourceName": "Dexamethasone (ophthalmic)",
+    "baseName": "Dexamethasone",
+    "resolvedDrugId": "02d71a5c-23c8-4cd2-aa2e-056ae24ef2fd"
+  },
+  {
+    "sourceName": "Dexamethasone (topical)",
+    "baseName": "Dexamethasone",
+    "resolvedDrugId": "02d71a5c-23c8-4cd2-aa2e-056ae24ef2fd"
+  },
+  {
+    "sourceName": "Dienestrol (topical)",
+    "baseName": "Dienestrol",
+    "resolvedDrugId": "4d02e675-a938-44fb-956b-571d7b4b8df2"
+  },
+  {
+    "sourceName": "Diflorasone (topical)",
+    "baseName": "Diflorasone",
+    "resolvedDrugId": "8f3d9f65-7a56-4359-9a63-933950b1aa0f"
+  },
+  {
+    "sourceName": "Estradiol (topical)",
+    "baseName": "Estradiol",
+    "resolvedDrugId": "bcba7133-0484-42a8-a926-b1a6e2510c2c"
+  },
+  {
+    "sourceName": "Fluocinonide (topical)",
+    "baseName": "Fluocinonide",
+    "resolvedDrugId": "3d027828-1e40-4c93-8ce8-bfdac8cbecc9"
+  },
+  {
+    "sourceName": "Flurandrenolide (topical)",
+    "baseName": "Flurandrenolide",
+    "resolvedDrugId": "868a1814-dbc8-418f-9ce0-d4036eae5ff1"
+  },
+  {
+    "sourceName": "Fluticasone (topical)",
+    "baseName": "Fluticasone",
+    "resolvedDrugId": "fb0f96ef-de02-4c6e-a6aa-19532627852b"
+  },
+  {
+    "sourceName": "Halcinonide (topical)",
+    "baseName": "Halcinonide",
+    "resolvedDrugId": "beb80e47-e1e2-4b6c-811f-2fe68f87e1cb"
+  },
+  {
+    "sourceName": "Hydrocortisone (topical)",
+    "baseName": "Hydrocortisone",
+    "resolvedDrugId": "20bfaf28-3223-4cd8-8b52-7d4ae4ca209a"
+  },
+  {
+    "sourceName": "Methylprednisolone (topical)",
+    "baseName": "Methylprednisolone",
+    "resolvedDrugId": "1bd4356a-0bac-4432-9d71-ac9e252d7c95"
+  },
+  {
+    "sourceName": "Prednicarbate (topical)",
+    "baseName": "Prednicarbate",
+    "resolvedDrugId": "60c4c057-8cba-45c9-8fed-388bf0cab7a7"
+  },
+  {
+    "sourceName": "Progesterone (topical)",
+    "baseName": "Progesterone",
+    "resolvedDrugId": "e7435a9a-7bbf-496a-ba15-cce79f33035b"
+  },
+  {
+    "sourceName": "Triamcinolone (ophthalmic)",
+    "baseName": "Triamcinolone",
+    "resolvedDrugId": "c925c309-6644-44d2-ac50-e139df001e92"
+  },
+  {
+    "sourceName": "Triamcinolone (topical)",
+    "baseName": "Triamcinolone",
+    "resolvedDrugId": "c925c309-6644-44d2-ac50-e139df001e92"
+  },
+  {
+    "sourceName": "Atropine (ophthalmic)",
+    "baseName": "Atropine",
+    "resolvedDrugId": "48613534-b370-4cd6-81d3-8a612d648602"
+  },
+  {
+    "sourceName": "Glycopyrronium (topical)",
+    "baseName": "Glycopyrronium",
+    "resolvedDrugId": "734193cc-1eb7-4c6c-bd44-abb47de06976"
+  },
+  {
+    "sourceName": "Insulin lispro (protamine)",
+    "baseName": "Insulin lispro",
+    "resolvedDrugId": "8a956228-8d70-4508-b0d2-a58ede943ff6"
+  },
+  {
+    "sourceName": "Scopolamine (ophthalmic)",
+    "baseName": "Scopolamine",
+    "resolvedDrugId": "ddafa3fc-6092-43a7-8aa6-a93ae6dc4701"
+  },
+  {
+    "sourceName": "Amphotericin B (liposomal)",
+    "baseName": "Amphotericin B",
+    "resolvedDrugId": "cab1f1af-8076-44b8-ae57-e9218f86c529"
+  },
+  {
+    "sourceName": "Daunorubicin (liposomal)",
+    "baseName": "Daunorubicin",
+    "resolvedDrugId": "e20ec87c-b3da-4ab4-9e32-b29e7c66a8f5"
+  },
+  {
+    "sourceName": "Doxepin (topical)",
+    "baseName": "Doxepin",
+    "resolvedDrugId": "6ab97f0a-0547-4545-91ec-ef62602ea2f6"
+  },
+  {
+    "sourceName": "Doxorubicin (liposomal)",
+    "baseName": "Doxorubicin",
+    "resolvedDrugId": "d99c99b2-011f-4091-b57e-5e00869b9a87"
+  },
+  {
+    "sourceName": "Amikacin (liposome)",
+    "baseName": "Amikacin",
+    "resolvedDrugId": "d0dea030-2e5e-4fb3-bcac-cdc7f1e56571"
+  },
+  {
+    "sourceName": "Salicylic acid (sodium)",
+    "baseName": "Salicylic acid",
+    "resolvedDrugId": "4df228b9-3df3-4fad-8dcd-39530c30857f"
+  },
+  {
+    "sourceName": "Ephedrine (nasal)",
+    "baseName": "Ephedrine",
+    "resolvedDrugId": "37f0e90b-d292-4e36-90f3-6e752c937daf"
+  },
+  {
+    "sourceName": "Epinephrine (ophthalmic)",
+    "baseName": "Epinephrine",
+    "resolvedDrugId": "71c26517-e871-4af8-883b-403826373d2f"
+  },
+  {
+    "sourceName": "Epinephrine (topical)",
+    "baseName": "Epinephrine",
+    "resolvedDrugId": "71c26517-e871-4af8-883b-403826373d2f"
+  },
+  {
+    "sourceName": "Aminolevulinic acid (topical)",
+    "baseName": "Aminolevulinic acid",
+    "resolvedDrugId": "6a9bb82e-dfe7-4996-abbf-16e733ed2647"
+  },
+  {
+    "sourceName": "Vibrio cholerae CVD 103-HgR strain live antigen (live)",
+    "baseName": "Vibrio cholerae CVD 103-HgR strain live antigen",
+    "resolvedDrugId": "8ee3eaeb-1657-4f34-9f56-2a2c9c4aea8b"
+  },
+  {
+    "sourceName": "Ketorolac (ophthalmic)",
+    "baseName": "Ketorolac",
+    "resolvedDrugId": "bd33d325-2225-4b84-9b4c-3c2d75ea7723"
+  },
+  {
+    "sourceName": "Prednisolone (ophthalmic)",
+    "baseName": "Prednisolone",
+    "resolvedDrugId": "bc954115-232c-4899-951c-16661d665758"
+  },
+  {
+    "sourceName": "Budesonide (nasal)",
+    "baseName": "Budesonide",
+    "resolvedDrugId": "32fc9afb-fc20-4636-86ce-b18c737b7d66"
+  },
+  {
+    "sourceName": "Betaxolol (ophthalmic)",
+    "baseName": "Betaxolol",
+    "resolvedDrugId": "7dcc1553-a1ef-43c8-bb2f-6b468b12d7b0"
+  },
+  {
+    "sourceName": "Carteolol (ophthalmic)",
+    "baseName": "Carteolol",
+    "resolvedDrugId": "98efa133-0b6c-4ffc-a439-40408ab30970"
+  },
+  {
+    "sourceName": "Cocaine (nasal)",
+    "baseName": "Cocaine",
+    "resolvedDrugId": "d2c42b8c-d2f4-40cb-8c17-8c6818fa6f28"
+  },
+  {
+    "sourceName": "Cocaine (topical)",
+    "baseName": "Cocaine",
+    "resolvedDrugId": "d2c42b8c-d2f4-40cb-8c17-8c6818fa6f28"
+  },
+  {
+    "sourceName": "Levobetaxolol (ophthalmic)",
+    "baseName": "Levobetaxolol",
+    "resolvedDrugId": "a84b0842-9613-4da7-b94c-7b953c58644c"
+  },
+  {
+    "sourceName": "Levobunolol (ophthalmic)",
+    "baseName": "Levobunolol",
+    "resolvedDrugId": "d35a7433-ef20-4ff3-bada-964ea955f236"
+  },
+  {
+    "sourceName": "Metipranolol (ophthalmic)",
+    "baseName": "Metipranolol",
+    "resolvedDrugId": "59876f9f-26da-4f06-ac59-7e8d2d187caa"
+  },
+  {
+    "sourceName": "Timolol (ophthalmic)",
+    "baseName": "Timolol",
+    "resolvedDrugId": "1330371e-326c-46cd-bade-deeea8175ea6"
+  },
+  {
+    "sourceName": "Testosterone (topical)",
+    "baseName": "Testosterone",
+    "resolvedDrugId": "36fc2cfc-1977-45f0-b7c5-4a4d6be6077d"
+  },
+  {
+    "sourceName": "Metronidazole (topical)",
+    "baseName": "Metronidazole",
+    "resolvedDrugId": "87402344-854a-4674-8c8e-43f937696830"
+  },
+  {
+    "sourceName": "Tetracaine (ophthalmic)",
+    "baseName": "Tetracaine",
+    "resolvedDrugId": "fbbe642f-6034-4608-a2a0-3dfa7b04928b"
+  },
+  {
+    "sourceName": "Diclofenac (topical)",
+    "baseName": "Diclofenac",
+    "resolvedDrugId": "80f51b64-1f48-400f-b293-f9586d0528e3"
+  },
+  {
+    "sourceName": "Lidocaine (topical)",
+    "baseName": "Lidocaine",
+    "resolvedDrugId": "d3cc1cc6-2500-4387-93f5-715a439a0410"
+  },
+  {
+    "sourceName": "Sodium phosphate, monobasic (p32)",
+    "baseName": "Sodium phosphate, monobasic",
+    "resolvedDrugId": "95cb00d3-a738-49ac-b2ac-0c46fd53f7ec"
+  },
+  {
+    "sourceName": "Neomycin (topical)",
+    "baseName": "Neomycin",
+    "resolvedDrugId": "8a347d3d-b408-4c82-896b-e5814e3f6a70"
+  },
+  {
+    "sourceName": "Doxycycline (topical)",
+    "baseName": "Doxycycline",
+    "resolvedDrugId": "98fc1ca2-3f72-4734-b310-dbda7036db28"
+  },
+  {
+    "sourceName": "Minocycline (topical)",
+    "baseName": "Minocycline",
+    "resolvedDrugId": "04ae911a-ee99-4533-8c82-ad4ba7f2f0be"
+  },
+  {
+    "sourceName": "Tetracycline (topical)",
+    "baseName": "Tetracycline",
+    "resolvedDrugId": "726618e7-fcc6-4400-8b0c-9267ee5f06c7"
+  },
+  {
+    "sourceName": "Carbamoylcholine (ophthalmic)",
+    "baseName": "Carbamoylcholine",
+    "resolvedDrugId": "50210735-1da7-42f1-a908-b2fd188e8d00"
+  },
+  {
+    "sourceName": "Demecarium (ophthalmic)",
+    "baseName": "Demecarium",
+    "resolvedDrugId": "537b48d5-2c7f-4d94-a5c2-56030df51626"
+  },
+  {
+    "sourceName": "Ipratropium (nasal)",
+    "baseName": "Ipratropium",
+    "resolvedDrugId": "876b875a-01a6-4200-aa0a-533a906c1164"
+  },
+  {
+    "sourceName": "Isoflurophate (ophthalmic)",
+    "baseName": "Isoflurophate",
+    "resolvedDrugId": "d27a94e4-e0ac-4e1c-a870-11b7eaf5f316"
+  },
+  {
+    "sourceName": "Olopatadine (nasal)",
+    "baseName": "Olopatadine",
+    "resolvedDrugId": "aaa11ba6-5ab3-473c-8cd4-eb189e7d535f"
+  },
+  {
+    "sourceName": "Phenylephrine (ophthalmic)",
+    "baseName": "Phenylephrine",
+    "resolvedDrugId": "51e2b726-57ed-47d6-be39-69485f0019e4"
+  },
+  {
+    "sourceName": "Physostigmine (ophthalmic)",
+    "baseName": "Physostigmine",
+    "resolvedDrugId": "2bad3113-0463-40b0-920b-2e74fdf85e6a"
+  },
+  {
+    "sourceName": "Pilocarpine (ophthalmic)",
+    "baseName": "Pilocarpine",
+    "resolvedDrugId": "293bea57-5457-4420-b5b0-bda87a04bc52"
+  },
+  {
+    "sourceName": "Brimonidine (ophthalmic)",
+    "baseName": "Brimonidine",
+    "resolvedDrugId": "76cf103b-0ee6-4389-8469-d95b6e7b7114"
+  },
+  {
+    "sourceName": "Brimonidine (topical)",
+    "baseName": "Brimonidine",
+    "resolvedDrugId": "76cf103b-0ee6-4389-8469-d95b6e7b7114"
+  },
+  {
+    "sourceName": "Prilocaine (topiclal)",
+    "baseName": "Prilocaine",
+    "resolvedDrugId": "3148cc6a-ec98-47a2-8b79-ba5c4de8c3d0"
+  },
+  {
+    "sourceName": "Antilymphocyte immunoglobulin (horse)",
+    "baseName": "Antilymphocyte immunoglobulin",
+    "resolvedDrugId": "8f731310-115b-47a3-8b57-0103241aa832"
+  },
+  {
+    "sourceName": "Fluticasone (nasal)",
+    "baseName": "Fluticasone",
+    "resolvedDrugId": "fb0f96ef-de02-4c6e-a6aa-19532627852b"
+  },
+  {
+    "sourceName": "Irinotecan (liposomal)",
+    "baseName": "Irinotecan",
+    "resolvedDrugId": "e187d98c-4db5-44a8-9ec6-618f6dfcd27e"
+  },
+  {
+    "sourceName": "Paclitaxel (protein-bound)",
+    "baseName": "Paclitaxel",
+    "resolvedDrugId": "61b6839a-4a81-4d18-8a9f-ee329ea9142a"
+  },
+  {
+    "sourceName": "Pimecrolimus (topical)",
+    "baseName": "Pimecrolimus",
+    "resolvedDrugId": "c391ff90-5e41-4650-abc1-b57603ec5887"
+  },
+  {
+    "sourceName": "Retapamulin (topical)",
+    "baseName": "Retapamulin",
+    "resolvedDrugId": "10dbf6fd-a0d8-4d24-be76-5e1b2b407f3d"
+  },
+  {
+    "sourceName": "Vincristine (liposome)",
+    "baseName": "Vincristine",
+    "resolvedDrugId": "eb3e3702-d1f2-428a-8ee6-58fcbe68513a"
+  },
+  {
+    "sourceName": "Azelastine (nasal)",
+    "baseName": "Azelastine",
+    "resolvedDrugId": "b5acade4-6751-4744-812e-1eaa29314fbe"
+  },
+  {
+    "sourceName": "Brinzolamide (ophthalmic)",
+    "baseName": "Brinzolamide",
+    "resolvedDrugId": "ee883b98-0081-4b69-9cd5-902810f6cacc"
+  },
+  {
+    "sourceName": "Bromfenac (ophthalmic)",
+    "baseName": "Bromfenac",
+    "resolvedDrugId": "54d2a29c-8d76-47a8-8514-b92247f377a4"
+  },
+  {
+    "sourceName": "Dorzolamide (ophthalmic)",
+    "baseName": "Dorzolamide",
+    "resolvedDrugId": "9acab92f-cba0-461f-b120-586d086dadac"
+  },
+  {
+    "sourceName": "Flurbiprofen (ophthalmic)",
+    "baseName": "Flurbiprofen",
+    "resolvedDrugId": "d3f9c4b5-f0aa-4cb2-8c57-4fc980157d69"
+  },
+  {
+    "sourceName": "Tositumomab (I-131)",
+    "baseName": "Tositumomab",
+    "resolvedDrugId": "d67ff244-afe8-4d0e-86f9-88f7864ebd31"
+  },
+  {
+    "sourceName": "Nepafenac (ophthalmic)",
+    "baseName": "Nepafenac",
+    "resolvedDrugId": "02e3578d-8c40-4bfc-849a-e9e86b88e9f9"
+  },
+  {
+    "sourceName": "Diclofenac (ophthalmic)",
+    "baseName": "Diclofenac",
+    "resolvedDrugId": "80f51b64-1f48-400f-b293-f9586d0528e3"
+  },
+  {
+    "sourceName": "Suprofen (ophthalmic)",
+    "baseName": "Suprofen",
+    "resolvedDrugId": "34d44862-987f-480a-af23-b71019534c31"
+  },
+  {
+    "sourceName": "Dexamethasone (nasal)",
+    "baseName": "Dexamethasone",
+    "resolvedDrugId": "02d71a5c-23c8-4cd2-aa2e-056ae24ef2fd"
+  },
+  {
+    "sourceName": "Triamcinolone (nasal)",
+    "baseName": "Triamcinolone",
+    "resolvedDrugId": "c925c309-6644-44d2-ac50-e139df001e92"
+  },
+  {
+    "sourceName": "Azelastine (ophthalmic)",
+    "baseName": "Azelastine",
+    "resolvedDrugId": "b5acade4-6751-4744-812e-1eaa29314fbe"
+  },
+  {
+    "sourceName": "Benzocaine (topical)",
+    "baseName": "Benzocaine",
+    "resolvedDrugId": "3cf7fcfa-21ba-425b-a747-9e7290a9a25f"
+  },
+  {
+    "sourceName": "Dapsone (topical)",
+    "baseName": "Dapsone",
+    "resolvedDrugId": "b9b256e3-b28d-4182-b09e-7e01fa4f873e"
+  },
+  {
+    "sourceName": "Hydrocortisone (ophthalmic)",
+    "baseName": "Hydrocortisone",
+    "resolvedDrugId": "20bfaf28-3223-4cd8-8b52-7d4ae4ca209a"
+  },
+  {
+    "sourceName": "Ciclesonide (nasal)",
+    "baseName": "Ciclesonide",
+    "resolvedDrugId": "715ccab4-cc18-4b90-9015-6e3ce03f4dcd"
+  },
+  {
+    "sourceName": "Flunisolide (nasal)",
+    "baseName": "Flunisolide",
+    "resolvedDrugId": "3c79e1a8-27f9-4438-ace4-df9fab679e81"
+  },
+  {
+    "sourceName": "Fluorometholone (ophthalmic)",
+    "baseName": "Fluorometholone",
+    "resolvedDrugId": "2347a931-a343-4b61-95fe-4ed18a8e5e03"
+  },
+  {
+    "sourceName": "Loteprednol (ophthalmic)",
+    "baseName": "Loteprednol",
+    "resolvedDrugId": "eaa21854-9abc-42b8-b673-908d9b0e0b29"
+  },
+  {
+    "sourceName": "Dinoprostone (topical)",
+    "baseName": "Dinoprostone",
+    "resolvedDrugId": "04a39e8a-3cfd-4c3e-bb1a-218011f66139"
+  },
+  {
+    "sourceName": "Dipivefrin (ophthalmic)",
+    "baseName": "Dipivefrin",
+    "resolvedDrugId": "27d3783a-b8e8-48c2-812a-4fdd0443ff76"
+  },
+  {
+    "sourceName": "Lidocaine (ophthalmic)",
+    "baseName": "Lidocaine",
+    "resolvedDrugId": "d3cc1cc6-2500-4387-93f5-715a439a0410"
+  },
+  {
+    "sourceName": "Miconazole (topical)",
+    "baseName": "Miconazole",
+    "resolvedDrugId": "d5b1c03e-5f8d-4ffd-beb8-7af7074d9d8a"
+  },
+  {
+    "sourceName": "Proparacaine (ophthalmic)",
+    "baseName": "Proparacaine",
+    "resolvedDrugId": "21754918-1d61-4065-bc42-55b0b1c46fc1"
+  },
+  {
+    "sourceName": "Pegaptanib (ophthalmic)",
+    "baseName": "Pegaptanib",
+    "resolvedDrugId": "642b7f13-f8b1-43b4-8cb6-622a25e289b8"
+  },
+  {
+    "sourceName": "Minoxidil (topical)",
+    "baseName": "Minoxidil",
+    "resolvedDrugId": "c0626adc-bead-4d1d-b7e7-a9f1a1b72080"
+  },
+  {
+    "sourceName": "Manganese (sulfate)",
+    "baseName": "Manganese",
+    "resolvedDrugId": "bab8bd88-1d35-4ed8-aa42-cc97d01d73ec"
+  },
+  {
+    "sourceName": "Manganese (chloride)",
+    "baseName": "Manganese",
+    "resolvedDrugId": "bab8bd88-1d35-4ed8-aa42-cc97d01d73ec"
+  },
+  {
+    "sourceName": "Gentamicin (topical)",
+    "baseName": "Gentamicin",
+    "resolvedDrugId": "02f14bd6-1fd9-41a9-9d26-7e2aa84b16cf"
+  },
+  {
+    "sourceName": "Naphazoline (ophthalmic)",
+    "baseName": "Naphazoline",
+    "resolvedDrugId": "dc44a69c-e958-4756-a988-1b56a54e4c62"
+  },
+  {
+    "sourceName": "Tetracaine (topical)",
+    "baseName": "Tetracaine",
+    "resolvedDrugId": "fbbe642f-6034-4608-a2a0-3dfa7b04928b"
+  },
+  {
+    "sourceName": "Oxymetazoline (ophthalmic)",
+    "baseName": "Oxymetazoline",
+    "resolvedDrugId": "d8b7b613-50cc-4243-9721-0e6c1491db8a"
+  },
+  {
+    "sourceName": "Oxymetazoline (nasal)",
+    "baseName": "Oxymetazoline",
+    "resolvedDrugId": "d8b7b613-50cc-4243-9721-0e6c1491db8a"
+  },
+  {
+    "sourceName": "Oxymetazoline (topical)",
+    "baseName": "Oxymetazoline",
+    "resolvedDrugId": "d8b7b613-50cc-4243-9721-0e6c1491db8a"
+  },
+  {
+    "sourceName": "Oxyquinoline (topical)",
+    "baseName": "Oxyquinoline",
+    "resolvedDrugId": "cafcd065-cdae-4e9c-b3bb-04d83b9fefb2"
+  },
+  {
+    "sourceName": "Naphazoline (nasal)",
+    "baseName": "Naphazoline",
+    "resolvedDrugId": "dc44a69c-e958-4756-a988-1b56a54e4c62"
+  },
+  {
+    "sourceName": "Phenylephrine (nasal)",
+    "baseName": "Phenylephrine",
+    "resolvedDrugId": "51e2b726-57ed-47d6-be39-69485f0019e4"
+  },
+  {
+    "sourceName": "Phenylephrine (topical)",
+    "baseName": "Phenylephrine",
+    "resolvedDrugId": "51e2b726-57ed-47d6-be39-69485f0019e4"
+  },
+  {
+    "sourceName": "Propylhexedrine (nasal)",
+    "baseName": "Propylhexedrine",
+    "resolvedDrugId": "6e277ae2-10a3-426b-ba58-68b8f4583796"
+  },
+  {
+    "sourceName": "Xylometazoline (nasal)",
+    "baseName": "Xylometazoline",
+    "resolvedDrugId": "277bb000-2dbd-48ca-b2c2-a15dd3527136"
+  },
+  {
+    "sourceName": "Dextran (low molecular weight)",
+    "baseName": "Dextran",
+    "resolvedDrugId": "155a1005-42bd-40de-a9a8-7596958d86ca"
+  },
+  {
+    "sourceName": "Dextran (-1)",
+    "baseName": "Dextran",
+    "resolvedDrugId": "155a1005-42bd-40de-a9a8-7596958d86ca"
+  },
+  {
+    "sourceName": "Dextran (high molecular weight)",
+    "baseName": "Dextran",
+    "resolvedDrugId": "155a1005-42bd-40de-a9a8-7596958d86ca"
+  },
+  {
+    "sourceName": "Heparin (flush)",
+    "baseName": "Heparin",
+    "resolvedDrugId": "e682d947-ada6-4bc5-90d4-300b6530f915"
+  },
+  {
+    "sourceName": "Factor IX Complex (Human)",
+    "baseName": "Factor IX Complex",
+    "resolvedDrugId": "d4ffe137-f367-499f-9683-f466919b6576"
+  },
+  {
+    "sourceName": "Methyl salicylate (topical)",
+    "baseName": "Methyl salicylate",
+    "resolvedDrugId": "0b7b81c2-46f7-419a-9848-4cf242505ad2"
+  },
+  {
+    "sourceName": "Econazole (topical)",
+    "baseName": "Econazole",
+    "resolvedDrugId": "284427b6-2844-4116-988d-3ea614437584"
+  },
+  {
+    "sourceName": "Cetylpyridinium (topical)",
+    "baseName": "Cetylpyridinium",
+    "resolvedDrugId": "4da5baa3-fdb4-4c6e-86a2-60d8852290fa"
+  },
+  {
+    "sourceName": "Chloramphenicol (ophthalmic)",
+    "baseName": "Chloramphenicol",
+    "resolvedDrugId": "b6731134-aa95-4bce-9591-30ec140b7bd8"
+  },
+  {
+    "sourceName": "Adapalene (topical)",
+    "baseName": "Adapalene",
+    "resolvedDrugId": "9e90e087-6621-47f9-a788-0925d357b621"
+  },
+  {
+    "sourceName": "Benzoyl peroxide (topical)",
+    "baseName": "Benzoyl peroxide",
+    "resolvedDrugId": "f73e08b3-3e04-46e1-9fc1-d606fcb88cd9"
+  },
+  {
+    "sourceName": "Salicylic acid (topical)",
+    "baseName": "Salicylic acid",
+    "resolvedDrugId": "4df228b9-3df3-4fad-8dcd-39530c30857f"
+  },
+  {
+    "sourceName": "Tazarotene (topical)",
+    "baseName": "Tazarotene",
+    "resolvedDrugId": "5dfa0ecb-4476-490e-9671-920799b26c71"
+  },
+  {
+    "sourceName": "Tretinoin (topical)",
+    "baseName": "Tretinoin",
+    "resolvedDrugId": "e80356d5-f689-4b55-85e6-a4d21e19bd9f"
+  },
+  {
+    "sourceName": "Trifarotene (topical)",
+    "baseName": "Trifarotene",
+    "resolvedDrugId": "b9445a5a-01a4-41c5-a463-370fe0976df3"
+  },
+  {
+    "sourceName": "Bupivacaine (liposome)",
+    "baseName": "Bupivacaine",
+    "resolvedDrugId": "c76f3b20-d243-4214-9f83-6552116b4bc8"
+  },
+  {
+    "sourceName": "Acyclovir (topical)",
+    "baseName": "Acyclovir",
+    "resolvedDrugId": "37d7cf2c-7131-46b3-a0e5-c47bdd259134"
+  },
+  {
+    "sourceName": "Resorcinol (topical)",
+    "baseName": "Resorcinol",
+    "resolvedDrugId": "26362e9d-539a-4b86-998d-758087f88670"
+  },
+  {
+    "sourceName": "Alitretinoin (topical)",
+    "baseName": "Alitretinoin",
+    "resolvedDrugId": "269d672a-dbd1-4984-a5e1-42096402bf0e"
+  },
+  {
+    "sourceName": "Bexarotene (topical)",
+    "baseName": "Bexarotene",
+    "resolvedDrugId": "4fd49e1f-2de6-46bd-9751-54779b9241f0"
+  },
+  {
+    "sourceName": "Silver nitrate (ophthalmic)",
+    "baseName": "Silver nitrate",
+    "resolvedDrugId": "8e98d335-f693-4998-b1d6-d017763d0697"
+  },
+  {
+    "sourceName": "Silver nitrate (topical)",
+    "baseName": "Silver nitrate",
+    "resolvedDrugId": "8e98d335-f693-4998-b1d6-d017763d0697"
+  },
+  {
+    "sourceName": "Silver sulfadiazine (topical)",
+    "baseName": "Silver sulfadiazine",
+    "resolvedDrugId": "961f5e05-bc98-48b5-aef2-5808fbb6b271"
+  },
+  {
+    "sourceName": "Imiquimod (topical)",
+    "baseName": "Imiquimod",
+    "resolvedDrugId": "491421dc-7908-45f1-b9ec-94bb7cb6ef68"
+  },
+  {
+    "sourceName": "Methoxsalen (topical)",
+    "baseName": "Methoxsalen",
+    "resolvedDrugId": "101d91e6-fcc3-43fa-84ad-5945e89f21e4"
+  },
+  {
+    "sourceName": "Diphenhydramine (topical)",
+    "baseName": "Diphenhydramine",
+    "resolvedDrugId": "ed20e0a7-e62f-4d65-a364-a5249672e299"
+  },
+  {
+    "sourceName": "Clindamycin (topical)",
+    "baseName": "Clindamycin",
+    "resolvedDrugId": "4dcbd701-7e1b-4369-9832-0a8acab5fe0f"
+  },
+  {
+    "sourceName": "Clioquinol (topical)",
+    "baseName": "Clioquinol",
+    "resolvedDrugId": "3a1d7626-3853-4289-a03e-54f2265ac8cd"
+  },
+  {
+    "sourceName": "Collagenase clostridium histolyticum (topical)",
+    "baseName": "Collagenase clostridium histolyticum",
+    "resolvedDrugId": "cc85439a-8d1e-433b-9989-c7a4cb511a22"
+  },
+  {
+    "sourceName": "Silver (topical)",
+    "baseName": "Silver",
+    "resolvedDrugId": "32337939-5a91-4e65-9ac7-718f1205c9fc"
+  },
+  {
+    "sourceName": "Thimerosal (topical)",
+    "baseName": "Thimerosal",
+    "resolvedDrugId": "a91f7fa0-5d45-4930-9ef4-51037ee5324f"
+  },
+  {
+    "sourceName": "Medrysone (ophthalmic)",
+    "baseName": "Medrysone",
+    "resolvedDrugId": "5fcb188d-b9b8-4d99-be4f-83bd185c8b90"
+  },
+  {
+    "sourceName": "Rimexolone (ophthalmic)",
+    "baseName": "Rimexolone",
+    "resolvedDrugId": "1fb19480-7674-4f81-8258-3e3e3f03190d"
+  },
+  {
+    "sourceName": "Difluprednate (ophthalmic)",
+    "baseName": "Difluprednate",
+    "resolvedDrugId": "7d445069-10f7-46c5-bbdf-3b0f1aa2fade"
+  },
+  {
+    "sourceName": "Penciclovir (topical)",
+    "baseName": "Penciclovir",
+    "resolvedDrugId": "8d4d853b-24db-4f55-8d23-97ef01145553"
+  },
+  {
+    "sourceName": "Sulfacetamide (ophthalmic)",
+    "baseName": "Sulfacetamide",
+    "resolvedDrugId": "fb8ed1dd-d62d-4e2d-803c-ddcbede81538"
+  },
+  {
+    "sourceName": "Ivermectin (topical)",
+    "baseName": "Ivermectin",
+    "resolvedDrugId": "e17c506d-1dc0-4f68-afe3-2a359f4a2ece"
+  },
+  {
+    "sourceName": "Iodine (topical)",
+    "baseName": "Iodine",
+    "resolvedDrugId": "41156a91-3d27-4db1-ad8c-f78fd2b4c44e"
+  },
+  {
+    "sourceName": "Coal tar (topical)",
+    "baseName": "Coal tar",
+    "resolvedDrugId": "f97d9115-6eca-41d4-afb8-9e9476e94bdb"
+  },
+  {
+    "sourceName": "Hexachlorophene (topical)",
+    "baseName": "Hexachlorophene",
+    "resolvedDrugId": "c917c7fa-590f-4bd8-80b5-02cf6fb135ce"
+  },
+  {
+    "sourceName": "Chloramphenicol (otic)",
+    "baseName": "Chloramphenicol",
+    "resolvedDrugId": "b6731134-aa95-4bce-9591-30ec140b7bd8"
+  },
+  {
+    "sourceName": "Benzalkonium (topical)",
+    "baseName": "Benzalkonium",
+    "resolvedDrugId": "5094e0d7-c6d3-4607-92c7-79ae0f6b936e"
+  },
+  {
+    "sourceName": "Chorionic Gonadotropin (Human)",
+    "baseName": "Chorionic Gonadotropin",
+    "resolvedDrugId": "41c23232-9065-412e-b9c1-5e4836fb7024"
+  },
+  {
+    "sourceName": "Cytarabine (liposomal)",
+    "baseName": "Cytarabine",
+    "resolvedDrugId": "5b33a7ec-4a69-48b2-b7be-90181b9755c3"
+  },
+  {
+    "sourceName": "Factor XIII (human)",
+    "baseName": "Factor XIII",
+    "resolvedDrugId": "10385342-a101-4db8-9e48-44538422ef0b"
+  },
+  {
+    "sourceName": "Cyclopentolate (ophthalmic)",
+    "baseName": "Cyclopentolate",
+    "resolvedDrugId": "df85533f-4c2d-4bba-9854-71e6073dbb00"
+  },
+  {
+    "sourceName": "Homatropine (ophthalmic)",
+    "baseName": "Homatropine",
+    "resolvedDrugId": "399bb2bf-c04d-47b8-b696-3a14f574f0e1"
+  },
+  {
+    "sourceName": "Tropicamide (ophthalmic)",
+    "baseName": "Tropicamide",
+    "resolvedDrugId": "461ca95b-8355-4187-80ee-41ee916a6baf"
+  },
+  {
+    "sourceName": "Phenylephrine (otic)",
+    "baseName": "Phenylephrine",
+    "resolvedDrugId": "51e2b726-57ed-47d6-be39-69485f0019e4"
+  }
+]

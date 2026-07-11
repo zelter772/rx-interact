@@ -1,0 +1,723 @@
+[
+  {
+    "sourceName": "Acetylsalicylic acid",
+    "rxcui": "1191",
+    "score": 100,
+    "matchedName": "Acetylsalicylic acid",
+    "resolvedDrugId": "24b19f70-13a2-4190-b323-4eec073d61fc"
+  },
+  {
+    "sourceName": "Salbutamol",
+    "rxcui": "435",
+    "score": 100,
+    "matchedName": "Salbutamol",
+    "resolvedDrugId": "542d21b5-b6ac-415d-8829-9a9d7c8971b2"
+  },
+  {
+    "sourceName": "Aloe Vera Leaf",
+    "rxcui": "1306128",
+    "score": 100,
+    "matchedName": "Aloe Vera Leaf",
+    "resolvedDrugId": "7c5d3616-8b62-43cb-8506-1d99bdc06883"
+  },
+  {
+    "sourceName": "Conjugated estrogens",
+    "rxcui": "4099",
+    "score": 100,
+    "matchedName": "Conjugated estrogens",
+    "resolvedDrugId": "628c6741-9344-4c71-bb29-7d372f06b116"
+  },
+  {
+    "sourceName": "Tetracosactide",
+    "rxcui": "2890",
+    "score": 100,
+    "matchedName": "Tetracosactide",
+    "resolvedDrugId": "74301639-f86e-4c28-88cb-80670563907b"
+  },
+  {
+    "sourceName": "Diclofenamide",
+    "rxcui": "3353",
+    "score": 100,
+    "matchedName": "Diclofenamide",
+    "resolvedDrugId": "013ec384-56c4-43ca-843a-1cabee1dd2d3"
+  },
+  {
+    "sourceName": "Dicoumarol",
+    "rxcui": "1598",
+    "score": 100,
+    "matchedName": "Dicoumarol",
+    "resolvedDrugId": "75f9d452-f96d-44d3-b7bc-069017c6ba2c"
+  },
+  {
+    "sourceName": "Esterified estrogens",
+    "rxcui": "214549",
+    "score": 100,
+    "matchedName": "Esterified estrogens",
+    "resolvedDrugId": "5b3beef2-f184-40d2-9f11-8e5cbf9b1f0a"
+  },
+  {
+    "sourceName": "Ethinylestradiol",
+    "rxcui": "4124",
+    "score": 100,
+    "matchedName": "Ethinylestradiol",
+    "resolvedDrugId": "e924bc1a-2673-4147-aefe-cc1eaeb3c0f9"
+  },
+  {
+    "sourceName": "Garlic",
+    "rxcui": "265647",
+    "score": 100,
+    "matchedName": "Garlic",
+    "resolvedDrugId": "f5def62e-ba30-4fb1-b156-3bcc0d755f80"
+  },
+  {
+    "sourceName": "Ginseng",
+    "rxcui": "325526",
+    "score": 100,
+    "matchedName": "Ginseng",
+    "resolvedDrugId": "1e99073a-6ade-4464-8b30-ec6a644761dd"
+  },
+  {
+    "sourceName": "Isoprenaline",
+    "rxcui": "6054",
+    "score": 100,
+    "matchedName": "Isoprenaline",
+    "resolvedDrugId": "a1c00d54-5d8b-4ef5-a42a-9c2f58e09460"
+  },
+  {
+    "sourceName": "Orciprenaline",
+    "rxcui": "7688",
+    "score": 100,
+    "matchedName": "Orciprenaline",
+    "resolvedDrugId": "2a30164a-61e6-4def-b406-e1741fa7675d"
+  },
+  {
+    "sourceName": "Metamfetamine",
+    "rxcui": "6816",
+    "score": 100,
+    "matchedName": "Metamfetamine",
+    "resolvedDrugId": "9fb967fb-c025-4f5a-94ed-6e07020d9eb1"
+  },
+  {
+    "sourceName": "Nicotinamide",
+    "rxcui": "7405",
+    "score": 100,
+    "matchedName": "Nicotinamide",
+    "resolvedDrugId": "8feb5d85-ac99-4098-95dc-12f150516e37"
+  },
+  {
+    "sourceName": "Norethisterone",
+    "rxcui": "7514",
+    "score": 100,
+    "matchedName": "Norethisterone",
+    "resolvedDrugId": "d565942b-df1b-4815-87c0-f816ca58dc59"
+  },
+  {
+    "sourceName": "Somatotropin",
+    "rxcui": "61148",
+    "score": 100,
+    "matchedName": "Somatotropin",
+    "resolvedDrugId": "7040aaec-7904-447b-9bcf-10e966d3e37a"
+  },
+  {
+    "sourceName": "Tioguanine",
+    "rxcui": "10485",
+    "score": 100,
+    "matchedName": "Tioguanine",
+    "resolvedDrugId": "bcb01478-18d6-4d92-b1cc-2793b12c57c9"
+  },
+  {
+    "sourceName": "Torasemide",
+    "rxcui": "38413",
+    "score": 100,
+    "matchedName": "Torasemide",
+    "resolvedDrugId": "41923e42-cec7-4d3e-bdc7-8c0c2f049a6b"
+  },
+  {
+    "sourceName": "Alimemazine",
+    "rxcui": "10825",
+    "score": 100,
+    "matchedName": "Alimemazine",
+    "resolvedDrugId": "14e208d2-ac7b-4526-b7c9-5d8a896b86ae"
+  },
+  {
+    "sourceName": "Turmeric",
+    "rxcui": "1114883",
+    "score": 100,
+    "matchedName": "Turmeric",
+    "resolvedDrugId": "12d7abde-fb49-41cb-9607-3b2ab2749123"
+  },
+  {
+    "sourceName": "Insulin human",
+    "rxcui": "253182",
+    "score": 100,
+    "matchedName": "Insulin human",
+    "resolvedDrugId": "4a179d98-5b7e-4ec7-8ecc-2b1d05c52c2e"
+  },
+  {
+    "sourceName": "Insulin glulisine",
+    "rxcui": "400008",
+    "score": 100,
+    "matchedName": "Insulin glulisine",
+    "resolvedDrugId": "fd8c28bb-fc4c-497b-a8a1-2c53b3b1171d"
+  },
+  {
+    "sourceName": "Ergometrine",
+    "rxcui": "4021",
+    "score": 100,
+    "matchedName": "Ergometrine",
+    "resolvedDrugId": "4f5f7457-7ff9-4d66-b1d0-821aa106a456"
+  },
+  {
+    "sourceName": "Levosalbutamol",
+    "rxcui": "237159",
+    "score": 100,
+    "matchedName": "Levosalbutamol",
+    "resolvedDrugId": "4cb8ce05-db43-4475-b4a2-96782398bc01"
+  },
+  {
+    "sourceName": "Methylergometrine",
+    "rxcui": "6883",
+    "score": 100,
+    "matchedName": "Methylergometrine",
+    "resolvedDrugId": "b62d4ded-6694-4f58-95fa-ac95472f9a99"
+  },
+  {
+    "sourceName": "Cyanocobalamin",
+    "rxcui": "11248",
+    "score": 100,
+    "matchedName": "Cyanocobalamin",
+    "resolvedDrugId": "04d7c455-0d8c-4104-8277-59ef66a91cdb"
+  },
+  {
+    "sourceName": "Dextropropoxyphene",
+    "rxcui": "8785",
+    "score": 100,
+    "matchedName": "Dextropropoxyphene",
+    "resolvedDrugId": "a08f3706-647d-4c5e-bb4c-227d025a3fda"
+  },
+  {
+    "sourceName": "Vasopressin",
+    "rxcui": "11149",
+    "score": 100,
+    "matchedName": "Vasopressin",
+    "resolvedDrugId": "ae6d8e18-13c2-4e3b-99c0-c982cc31581e"
+  },
+  {
+    "sourceName": "Echinacea",
+    "rxcui": "228041",
+    "score": 100,
+    "matchedName": "Echinacea",
+    "resolvedDrugId": "0741f9ba-835a-4979-a6e4-7ec098fedcd1"
+  },
+  {
+    "sourceName": "Rifampicin",
+    "rxcui": "9384",
+    "score": 100,
+    "matchedName": "Rifampicin",
+    "resolvedDrugId": "fbd62240-a677-4bcd-b7b2-248e490b84b9"
+  },
+  {
+    "sourceName": "St. John's Wort",
+    "rxcui": "258326",
+    "score": 100,
+    "matchedName": "St. John's Wort",
+    "resolvedDrugId": "97525f12-0ffd-4fd4-b004-5f79109cd61e"
+  },
+  {
+    "sourceName": "Bifidobacterium longum infantis",
+    "rxcui": "100213",
+    "score": 100,
+    "matchedName": "Bifidobacterium longum infantis",
+    "resolvedDrugId": "0d1b8e9d-174c-4acf-bb8f-823b8d539d42"
+  },
+  {
+    "sourceName": "Calcium glucoheptonate",
+    "rxcui": "47618",
+    "score": 100,
+    "matchedName": "Calcium glucoheptonate",
+    "resolvedDrugId": "df02e76a-220f-413f-8e6e-8defc45a15af"
+  },
+  {
+    "sourceName": "Methylphenobarbital",
+    "rxcui": "6758",
+    "score": 100,
+    "matchedName": "Methylphenobarbital",
+    "resolvedDrugId": "6ab44007-6a8b-464f-8d24-408a0cdd4363"
+  },
+  {
+    "sourceName": "Meticillin",
+    "rxcui": "2181306",
+    "score": 100,
+    "matchedName": "Meticillin",
+    "resolvedDrugId": "fba5a5ea-23c4-4f26-8323-67f13dd22f24"
+  },
+  {
+    "sourceName": "Benzylpenicillin",
+    "rxcui": "7980",
+    "score": 100,
+    "matchedName": "Benzylpenicillin",
+    "resolvedDrugId": "6b2186e6-e7d6-4622-bc70-5341add65e5e"
+  },
+  {
+    "sourceName": "Phenoxymethylpenicillin",
+    "rxcui": "7984",
+    "score": 100,
+    "matchedName": "Phenoxymethylpenicillin",
+    "resolvedDrugId": "1b1427ee-51f2-4366-91e3-1967b9007b90"
+  },
+  {
+    "sourceName": "Mesalazine",
+    "rxcui": "52582",
+    "score": 100,
+    "matchedName": "Mesalazine",
+    "resolvedDrugId": "7042bfe8-bfa3-4e20-b4c4-6eaff449da82"
+  },
+  {
+    "sourceName": "Clostridium tetani toxoid antigen (formaldehyde inactivated)",
+    "rxcui": "798306",
+    "score": 100,
+    "matchedName": "Clostridium tetani toxoid antigen (formaldehyde inactivated)",
+    "resolvedDrugId": "a6005cfc-49b3-443d-a152-7cad54917bd1"
+  },
+  {
+    "sourceName": "Bacillus calmette-guerin substrain tice live antigen",
+    "rxcui": "221050",
+    "score": 100,
+    "matchedName": "Bacillus calmette-guerin substrain tice live antigen",
+    "resolvedDrugId": "c139af8f-eb84-40e0-8f81-9533c9533b94"
+  },
+  {
+    "sourceName": "Frangula purshiana bark",
+    "rxcui": "1350209",
+    "score": 100,
+    "matchedName": "Frangula purshiana bark",
+    "resolvedDrugId": "01807e0d-7d2f-46e6-a4d3-a0e0c78991dc"
+  },
+  {
+    "sourceName": "Cholestyramine",
+    "rxcui": "2447",
+    "score": 100,
+    "matchedName": "Cholestyramine",
+    "resolvedDrugId": "ace282b3-61fa-4eaf-ae83-5b8f24de5281"
+  },
+  {
+    "sourceName": "Human papillomavirus type 11 L1 capsid protein antigen",
+    "rxcui": "798262",
+    "score": 100,
+    "matchedName": "Human papillomavirus type 11 L1 capsid protein antigen",
+    "resolvedDrugId": "79d4c79b-1696-47b3-bdf6-1916ec07e0f7"
+  },
+  {
+    "sourceName": "Lyme disease vaccine (recombinant OspA)",
+    "rxcui": "54214",
+    "score": 100,
+    "matchedName": "Lyme disease vaccine (recombinant OspA)",
+    "resolvedDrugId": "f88145e2-ed00-4edd-99ea-d488e743bb66"
+  },
+  {
+    "sourceName": "Measles virus vaccine live attenuated",
+    "rxcui": "804179",
+    "score": 100,
+    "matchedName": "Measles virus vaccine live attenuated",
+    "resolvedDrugId": "f2b32593-5d65-4037-a5c7-de9471e7beb2"
+  },
+  {
+    "sourceName": "Meningococcal polysaccharide vaccine group C",
+    "rxcui": "29503",
+    "score": 100,
+    "matchedName": "Meningococcal polysaccharide vaccine group C",
+    "resolvedDrugId": "0499d495-25db-46d4-80d1-2400cb5394aa"
+  },
+  {
+    "sourceName": "Mumps virus strain B level jeryl lynn live antigen",
+    "rxcui": "798372",
+    "score": 100,
+    "matchedName": "Mumps virus strain B level jeryl lynn live antigen",
+    "resolvedDrugId": "fe3ea48f-0d9a-41f4-99a9-6d8f5eaae464"
+  },
+  {
+    "sourceName": "Poliovirus type 1 antigen (formaldehyde inactivated)",
+    "rxcui": "763096",
+    "score": 100,
+    "matchedName": "Poliovirus type 1 antigen (formaldehyde inactivated)",
+    "resolvedDrugId": "ac788f30-c55d-43d9-ab40-c0ab9827955a"
+  },
+  {
+    "sourceName": "Rubella virus vaccine",
+    "rxcui": "762817",
+    "score": 100,
+    "matchedName": "Rubella virus vaccine",
+    "resolvedDrugId": "01adc531-1f54-43a6-8c13-31963b90d7f0"
+  },
+  {
+    "sourceName": "Smallpox (Vaccinia) Vaccine, Live",
+    "rxcui": "1492300",
+    "score": 100,
+    "matchedName": "Smallpox (Vaccinia) Vaccine, Live",
+    "resolvedDrugId": "a8088d6c-b37e-4684-8576-be98caee058f"
+  },
+  {
+    "sourceName": "Trichophyton mentagrophytes",
+    "rxcui": "867357",
+    "score": 100,
+    "matchedName": "Trichophyton mentagrophytes",
+    "resolvedDrugId": "33de4bb6-016e-41d5-aa7e-cf65a2ab52cf"
+  },
+  {
+    "sourceName": "Tuberculin purified protein derivative",
+    "rxcui": "8948",
+    "score": 100,
+    "matchedName": "Tuberculin purified protein derivative",
+    "resolvedDrugId": "373207d4-9ced-4985-a1cf-a753532fdac8"
+  },
+  {
+    "sourceName": "Yellow Fever Vaccine",
+    "rxcui": "804187",
+    "score": 100,
+    "matchedName": "Yellow Fever Vaccine",
+    "resolvedDrugId": "efaa5f11-2571-49d9-baf5-cdfd2cdef6f3"
+  },
+  {
+    "sourceName": "Diamorphine",
+    "rxcui": "3304",
+    "score": 100,
+    "matchedName": "Diamorphine",
+    "resolvedDrugId": "3942e276-9243-4d58-87d2-6acd7efb4e36"
+  },
+  {
+    "sourceName": "Human botulinum neurotoxin A/B immune globulin",
+    "rxcui": "544488",
+    "score": 100,
+    "matchedName": "Human botulinum neurotoxin A/B immune globulin",
+    "resolvedDrugId": "e735c32e-8e2e-4013-928d-63e119f017c3"
+  },
+  {
+    "sourceName": "Belladonna",
+    "rxcui": "89781",
+    "score": 100,
+    "matchedName": "Belladonna",
+    "resolvedDrugId": "950ceaee-0049-4ce0-b94f-f26091d5c5f8"
+  },
+  {
+    "sourceName": "Benzatropine",
+    "rxcui": "1424",
+    "score": 100,
+    "matchedName": "Benzatropine",
+    "resolvedDrugId": "830f6c54-ed2d-4526-911a-203742eeaa68"
+  },
+  {
+    "sourceName": "Mepyramine",
+    "rxcui": "9009",
+    "score": 100,
+    "matchedName": "Mepyramine",
+    "resolvedDrugId": "0cc767b1-aa14-4ae0-88bf-0bc0c4d78fb5"
+  },
+  {
+    "sourceName": "Secretin human",
+    "rxcui": "606396",
+    "score": 100,
+    "matchedName": "Secretin human",
+    "resolvedDrugId": "3f920a4d-fa96-4ad3-8be3-e4cd348adaf5"
+  },
+  {
+    "sourceName": "Ginkgo biloba",
+    "rxcui": "236809",
+    "score": 100,
+    "matchedName": "Ginkgo biloba",
+    "resolvedDrugId": "2d1a8a4b-35d1-42f9-ac39-e14488c382d7"
+  },
+  {
+    "sourceName": "Interferon alfa-2a, Recombinant",
+    "rxcui": "5879",
+    "score": 100,
+    "matchedName": "Interferon alfa-2a, Recombinant",
+    "resolvedDrugId": "cee29299-d7f1-4fb1-8c2c-6d665e8e086c"
+  },
+  {
+    "sourceName": "Muromonab",
+    "rxcui": "42405",
+    "score": 100,
+    "matchedName": "Muromonab",
+    "resolvedDrugId": "461dfd9d-1323-4059-94a4-3b52cabdc2eb"
+  },
+  {
+    "sourceName": "Valaciclovir",
+    "rxcui": "73645",
+    "score": 100,
+    "matchedName": "Valaciclovir",
+    "resolvedDrugId": "6b5a0443-5dff-4d32-9d04-3a7b12f6f66e"
+  },
+  {
+    "sourceName": "Oxitriptan",
+    "rxcui": "94",
+    "score": 100,
+    "matchedName": "Oxitriptan",
+    "resolvedDrugId": "b50a098e-f121-42f7-8a36-5c6ef25b6166"
+  },
+  {
+    "sourceName": "Pentoxyverine",
+    "rxcui": "20217",
+    "score": 100,
+    "matchedName": "Pentoxyverine",
+    "resolvedDrugId": "e9a459c4-b385-4c0a-8951-2d972ce92741"
+  },
+  {
+    "sourceName": "Clofedanol",
+    "rxcui": "21254",
+    "score": 100,
+    "matchedName": "Clofedanol",
+    "resolvedDrugId": "98671eb2-b86f-49aa-870e-ee2475e7b787"
+  },
+  {
+    "sourceName": "Kava",
+    "rxcui": "285228",
+    "score": 100,
+    "matchedName": "Kava",
+    "resolvedDrugId": "4689fb58-4988-4fc9-b2db-cf44692c4c10"
+  },
+  {
+    "sourceName": "Valerian",
+    "rxcui": "253206",
+    "score": 100,
+    "matchedName": "Valerian",
+    "resolvedDrugId": "9d7dbda7-130d-4638-8c68-8d04a13219c4"
+  },
+  {
+    "sourceName": "Chamomile",
+    "rxcui": "1309226",
+    "score": 100,
+    "matchedName": "Chamomile",
+    "resolvedDrugId": "604d9859-2f71-4659-847e-8d4230d18c25"
+  },
+  {
+    "sourceName": "Ginger",
+    "rxcui": "285241",
+    "score": 100,
+    "matchedName": "Ginger",
+    "resolvedDrugId": "c6904a30-d8fe-42b6-83ac-12e62c796d12"
+  },
+  {
+    "sourceName": "Cefradine",
+    "rxcui": "2239",
+    "score": 100,
+    "matchedName": "Cefradine",
+    "resolvedDrugId": "f5a7207e-2b28-4f0c-b2dc-3dc4758a0216"
+  },
+  {
+    "sourceName": "Fludeoxyglucose (18F)",
+    "rxcui": "1362737",
+    "score": 100,
+    "matchedName": "Fludeoxyglucose (18F)",
+    "resolvedDrugId": "cea552b9-4a6a-497e-aa56-c4819a39f2be"
+  },
+  {
+    "sourceName": "Diiodohydroxyquinoline",
+    "rxcui": "3435",
+    "score": 100,
+    "matchedName": "Diiodohydroxyquinoline",
+    "resolvedDrugId": "c5720c87-8949-476a-8e46-9f71ac5db705"
+  },
+  {
+    "sourceName": "Triethylenetetramine",
+    "rxcui": "10798",
+    "score": 100,
+    "matchedName": "Triethylenetetramine",
+    "resolvedDrugId": "7e088bf0-51ab-4676-a93b-57ac127c0427"
+  },
+  {
+    "sourceName": "Goldenseal",
+    "rxcui": "1372255",
+    "score": 100,
+    "matchedName": "Goldenseal",
+    "resolvedDrugId": "a46960b7-7600-4d14-8285-ffe3f4b5570c"
+  },
+  {
+    "sourceName": "Rifamycin",
+    "rxcui": "35616",
+    "score": 100,
+    "matchedName": "Rifamycin",
+    "resolvedDrugId": "5c88bf71-9b8e-423f-801d-182895cf3ecc"
+  },
+  {
+    "sourceName": "Cefalotin",
+    "rxcui": "2236",
+    "score": 100,
+    "matchedName": "Cefalotin",
+    "resolvedDrugId": "b63ac3d0-f5c0-4291-a8b3-a460071dd4c7"
+  },
+  {
+    "sourceName": "Cefapirin",
+    "rxcui": "2238",
+    "score": 100,
+    "matchedName": "Cefapirin",
+    "resolvedDrugId": "e711c12a-a0fb-4580-b14b-210d756053d8"
+  },
+  {
+    "sourceName": "Cromoglicic acid",
+    "rxcui": "42612",
+    "score": 100,
+    "matchedName": "Cromoglicic acid",
+    "resolvedDrugId": "8972e437-04c5-440b-8af5-e765083a48df"
+  },
+  {
+    "sourceName": "Pegademase",
+    "rxcui": "59768",
+    "score": 100,
+    "matchedName": "Pegademase",
+    "resolvedDrugId": "52ddc3db-95d2-4153-a7eb-02d8aa5d4e4c"
+  },
+  {
+    "sourceName": "Phylloquinone",
+    "rxcui": "8308",
+    "score": 100,
+    "matchedName": "Phylloquinone",
+    "resolvedDrugId": "493cd7cf-3287-468b-9364-6d35f03f9ec1"
+  },
+  {
+    "sourceName": "Iron Dextran",
+    "rxcui": "5992",
+    "score": 100,
+    "matchedName": "Iron Dextran",
+    "resolvedDrugId": "205d158e-a563-48f6-81af-470c42fa3991"
+  },
+  {
+    "sourceName": "Capsicum",
+    "rxcui": "319780",
+    "score": 100,
+    "matchedName": "Capsicum",
+    "resolvedDrugId": "9e63973f-cf3c-461f-8f40-1afbcd2e71fa"
+  },
+  {
+    "sourceName": "Clove",
+    "rxcui": "1364295",
+    "score": 100,
+    "matchedName": "Clove",
+    "resolvedDrugId": "ef421bca-47ab-4e92-bbf3-03863e99cba8"
+  },
+  {
+    "sourceName": "Aminobenzoic acid",
+    "rxcui": "74",
+    "score": 100,
+    "matchedName": "Aminobenzoic acid",
+    "resolvedDrugId": "9c7e77ab-8e81-471c-bb15-4f5a969186a2"
+  },
+  {
+    "sourceName": "Saw palmetto",
+    "rxcui": "236344",
+    "score": 100,
+    "matchedName": "Saw palmetto",
+    "resolvedDrugId": "0394cebe-cb29-4cce-8bb8-c78068152771"
+  },
+  {
+    "sourceName": "Aminocaproic acid",
+    "rxcui": "99",
+    "score": 100,
+    "matchedName": "Aminocaproic acid",
+    "resolvedDrugId": "210a6ff9-b994-43e0-ac1f-f4a1aac1686c"
+  },
+  {
+    "sourceName": "Calcipotriol",
+    "rxcui": "29365",
+    "score": 100,
+    "matchedName": "Calcipotriol",
+    "resolvedDrugId": "7be48031-c99a-4314-a072-83de45b8f8bb"
+  },
+  {
+    "sourceName": "Erythropoietin",
+    "rxcui": "105694",
+    "score": 100,
+    "matchedName": "Erythropoietin",
+    "resolvedDrugId": "f40a4de1-7a45-423a-8336-a8afd17ea4be"
+  },
+  {
+    "sourceName": "Coenzyme M",
+    "rxcui": "1546354",
+    "score": 100,
+    "matchedName": "Coenzyme M",
+    "resolvedDrugId": "ad53a5ae-c69b-493c-add7-4763ab958ef6"
+  },
+  {
+    "sourceName": "Chondroitin sulfate",
+    "rxcui": "2473",
+    "score": 100,
+    "matchedName": "Chondroitin sulfate",
+    "resolvedDrugId": "4fc4febe-b233-4236-bac7-34edb0b80f84"
+  },
+  {
+    "sourceName": "Cranberry",
+    "rxcui": "125933",
+    "score": 100,
+    "matchedName": "Cranberry",
+    "resolvedDrugId": "c75c06cb-ca3b-4357-8622-997d7cade39e"
+  },
+  {
+    "sourceName": "Papaya",
+    "rxcui": "1011426",
+    "score": 100,
+    "matchedName": "Papaya",
+    "resolvedDrugId": "cf3bdb4c-087b-4c9a-be52-40056932fa6e"
+  },
+  {
+    "sourceName": "Follitropin",
+    "rxcui": "227518",
+    "score": 100,
+    "matchedName": "Follitropin",
+    "resolvedDrugId": "a4480768-7cff-4d1e-884a-0176a30ab5b9"
+  },
+  {
+    "sourceName": "Samarium (153Sm) lexidronam",
+    "rxcui": "177906",
+    "score": 100,
+    "matchedName": "Samarium (153Sm) lexidronam",
+    "resolvedDrugId": "0a80b81e-36ee-4f5e-9295-3a2bce244264"
+  },
+  {
+    "sourceName": "Amrinone",
+    "rxcui": "738",
+    "score": 100,
+    "matchedName": "Amrinone",
+    "resolvedDrugId": "b44ee424-93a5-4957-9d6e-ec827dc78518"
+  },
+  {
+    "sourceName": "Clomifene",
+    "rxcui": "2596",
+    "score": 100,
+    "matchedName": "Clomifene",
+    "resolvedDrugId": "a9decd70-d287-45fd-a9e1-f1bba2cf5f9a"
+  },
+  {
+    "sourceName": "Hexaminolevulinate",
+    "rxcui": "1426872",
+    "score": 100,
+    "matchedName": "Hexaminolevulinate",
+    "resolvedDrugId": "fe5713d6-44f1-4eb5-b924-17cf5aed87e3"
+  },
+  {
+    "sourceName": "Flax seed",
+    "rxcui": "318224",
+    "score": 100,
+    "matchedName": "Flax seed",
+    "resolvedDrugId": "3d706ac6-9e41-4200-8f14-2c9969799546"
+  },
+  {
+    "sourceName": "Milk thistle",
+    "rxcui": "259274",
+    "score": 100,
+    "matchedName": "Milk thistle",
+    "resolvedDrugId": "7b279870-27d4-49a4-bcfb-6762056f0e2e"
+  },
+  {
+    "sourceName": "Dextrose, unspecified form",
+    "rxcui": "4850",
+    "score": 100,
+    "matchedName": "Dextrose, unspecified form",
+    "resolvedDrugId": "cc555532-ab0d-45dd-b1f8-16498fe424bd"
+  },
+  {
+    "sourceName": "Ergoloid mesylate",
+    "rxcui": "4024",
+    "score": 100,
+    "matchedName": "Ergoloid mesylate",
+    "resolvedDrugId": "0ddadb32-fa5e-4693-bba8-8b9ec3b96e80"
+  }
+]
