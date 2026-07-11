@@ -4,7 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { createClient } from "@/lib/supabase/server";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { AuthButton } from "@/components/AuthButton";
-import { SavedDrugsList } from "@/components/drug/SavedDrugsList";
+import { SavedDrugsDashboard } from "@/components/drug/SavedDrugsDashboard";
 
 export default async function DashboardPage() {
   const supabase = await createClient();
@@ -53,41 +53,21 @@ export default async function DashboardPage() {
         Your saved drugs
       </h1>
 
-      <div className="mt-4 flex gap-6">
-        <div>
-          <p className="font-display text-2xl font-semibold text-ink">
-            {items.length}
-          </p>
-          <p className="font-sans text-xs text-ink/40">
-            drug{items.length === 1 ? "" : "s"} saved
-          </p>
-        </div>
-        <div>
-          <p className="font-display text-2xl font-semibold text-ink">
-            {memberSince}
-          </p>
-          <p className="font-sans text-xs text-ink/40">member since</p>
-        </div>
-      </div>
-
-      <div className="mt-10">
-        <SavedDrugsList
-          initialItems={items
-            .map((item) => {
-              const drug = Array.isArray(item.drugs)
-                ? item.drugs[0]
-                : item.drugs;
-              if (!drug) return null;
-              return {
-                id: item.id,
-                drugId: drug.id,
-                rxcui: drug.rxcui,
-                name: drug.name,
-              };
-            })
-            .filter((x): x is NonNullable<typeof x> => x !== null)}
-        />
-      </div>
+      <SavedDrugsDashboard
+        initialItems={items
+          .map((item) => {
+            const drug = Array.isArray(item.drugs) ? item.drugs[0] : item.drugs;
+            if (!drug) return null;
+            return {
+              id: item.id,
+              drugId: drug.id,
+              rxcui: drug.rxcui,
+              name: drug.name,
+            };
+          })
+          .filter((x): x is NonNullable<typeof x> => x !== null)}
+        memberSince={memberSince}
+      />
     </main>
   );
 }

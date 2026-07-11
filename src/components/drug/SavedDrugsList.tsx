@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Bookmark } from "lucide-react";
 import { SaveButton } from "@/components/drug/SaveButton";
@@ -14,10 +14,16 @@ interface SavedDrug {
 
 export function SavedDrugsList({
   initialItems,
+  onCountChange,
 }: {
   initialItems: SavedDrug[];
+  onCountChange?: (count: number) => void;
 }) {
   const [items, setItems] = useState(initialItems);
+
+  useEffect(() => {
+    onCountChange?.(items.length);
+  }, [items.length, onCountChange]);
 
   function handleUnsave(itemId: string) {
     setItems((prev) => prev.filter((i) => i.id !== itemId));
