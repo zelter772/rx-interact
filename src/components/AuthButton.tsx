@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { LogOut, Bookmark } from "lucide-react";
+import { LogOut, Bookmark, History } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import Link from "next/link";
 
@@ -99,6 +99,14 @@ export function AuthButton() {
         >
           <Bookmark className="h-4 w-4" />
           Saved drugs
+        </Link>
+        <Link
+          href="/history"
+          onClick={() => setOpen(false)}
+          className="flex w-full items-center gap-2 px-3 py-2 font-sans text-sm text-ink/70 transition-colors hover:bg-brand-light hover:text-brand"
+        >
+          <History className="h-4 w-4" />
+          Search history
         </Link>
         <button
           onClick={signOut}

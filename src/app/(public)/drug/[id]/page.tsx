@@ -61,12 +61,21 @@ export default async function DrugPage({ params }: DrugPageProps) {
   }
 
   const name = dbDrug?.name ?? properties?.name ?? "Unknown drug";
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
 
   const [related, drugClasses, label, interactions] = await Promise.all([
     getRelatedConcepts(rxcui),
     getDrugClasses(rxcui),
     getDrugLabel(rxcui, name),
     dbDrug ? getInteractionsForDrug(dbDrug.id) : Promise.resolve(null),
+    user && dbDrug
+      ? supabase.from("search_history").insert({
+          user_id: user.id,
+          drug_id: dbDrug.id,
+        })
+      : Promise.resolve(null),
   ]);
 
   const ttyLabel = properties?.tty
