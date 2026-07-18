@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { History, Trash2, X } from "lucide-react";
+import { History, X } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 
 interface HistoryItem {
