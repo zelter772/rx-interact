@@ -8,6 +8,7 @@ import {
   Patrick_Hand,
 } from "next/font/google";
 import NextTopLoader from "nextjs-toploader";
+import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
@@ -73,6 +74,7 @@ export default function RootLayout({
           />
           {children}
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
